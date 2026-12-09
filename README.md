@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg?v=20261210"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg?v=20261210"/>
-  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg?v=20261210" width="100%" alt="MD. Masum Billah — animated premium portfolio cover"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg?v=20261209-premium3"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg?v=20261209-premium3"/>
+  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg?v=20261209-premium3" width="100%" alt="MD. Masum Billah — animated premium portfolio cover"/>
 </picture>
 
 <br/>
@@ -105,14 +105,14 @@ I’m comfortable working between technical teams, business stakeholders, servic
 A focused overview of the capabilities I bring to technology, business operations and digital product delivery.
 
 <table>
-<tr><td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-web-development.svg?v=20261210" width="40" align="left" alt=""/> **Web & Application Development**<br/>Business websites, custom web applications, admin dashboards, APIs and database-backed platforms.</td>
-<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-mobile-products.svg?v=20261210" width="40" align="left" alt=""/> **Mobile App & Product Solutions**<br/>Flutter-based Android and iOS experiences, product planning, MVP definition and integrations.</td></tr>
-<tr><td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-hosting-infrastructure.svg?v=20261210" width="40" align="left" alt=""/> **Domains, Hosting & Infrastructure**<br/>Domain management, cPanel/WHM, DNS, SSL, migrations and hosting integrations.</td>
-<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-it-support.svg?v=20261210" width="40" align="left" alt=""/> **IT Support & Systems**<br/>Business IT coordination, technical troubleshooting, system setup, website/email support and maintenance.</td></tr>
-<tr><td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-business-automation.svg?v=20261210" width="40" align="left" alt=""/> **Business Process & Automation**<br/>HR and payroll workflows, Excel automation, KPI tracking, dashboards, ERP coordination and reporting.</td>
-<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-business-development.svg?v=20261210" width="40" align="left" alt=""/> **Business Development & Project Coordination**<br/>Service positioning, project delivery, stakeholder coordination, client requirements and operational follow-through.</td></tr>
-<tr><td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-creative-marketing.svg?v=20261210" width="40" align="left" alt=""/> **Creative & Digital Marketing**<br/>Digital content, motion-graphic concepts, promotional materials, brand communication and UI/UX feedback.</td>
-<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-technology-consulting.svg?v=20261210" width="40" align="left" alt=""/> **Technology Planning & Consulting**<br/>IT solution planning, requirements, platform roadmaps, MVP scoping, implementation guidance and handover.</td></tr>
+<tr><td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-web-development.svg?v=20261209-premium3" width="40" align="left" alt=""/> **Web & Application Development**<br/>Business websites, custom web applications, admin dashboards, APIs and database-backed platforms.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-mobile-products.svg?v=20261209-premium3" width="40" align="left" alt=""/> **Mobile App & Product Solutions**<br/>Flutter-based Android and iOS experiences, product planning, MVP definition and integrations.</td></tr>
+<tr><td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-hosting-infrastructure.svg?v=20261209-premium3" width="40" align="left" alt=""/> **Domains, Hosting & Infrastructure**<br/>Domain management, cPanel/WHM, DNS, SSL, migrations and hosting integrations.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-it-support.svg?v=20261209-premium3" width="40" align="left" alt=""/> **IT Support & Systems**<br/>Business IT coordination, technical troubleshooting, system setup, website/email support and maintenance.</td></tr>
+<tr><td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-business-automation.svg?v=20261209-premium3" width="40" align="left" alt=""/> **Business Process & Automation**<br/>HR and payroll workflows, Excel automation, KPI tracking, dashboards, ERP coordination and reporting.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-business-development.svg?v=20261209-premium3" width="40" align="left" alt=""/> **Business Development & Project Coordination**<br/>Service positioning, project delivery, stakeholder coordination, client requirements and operational follow-through.</td></tr>
+<tr><td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-creative-marketing.svg?v=20261209-premium3" width="40" align="left" alt=""/> **Creative & Digital Marketing**<br/>Digital content, motion-graphic concepts, promotional materials, brand communication and UI/UX feedback.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-technology-consulting.svg?v=20261209-premium3" width="40" align="left" alt=""/> **Technology Planning & Consulting**<br/>IT solution planning, requirements, platform roadmaps, MVP scoping, implementation guidance and handover.</td></tr>
 </table>
 
 ## Selected projects
