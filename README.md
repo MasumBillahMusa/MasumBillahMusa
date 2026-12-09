@@ -163,8 +163,9 @@ I bring a business-first mindset, hands-on technical understanding and a strong 
     </td>
     <td width="50%" valign="top">
       <h3>06 &nbsp; Rakhalia Asset Share Ltd.</h3>
-      <strong>REAL ESTATE / LAND / ECO RESORT</strong>
-      <p>Business and operational initiatives across real estate, land-share projects and eco-resort development — connecting project vision with customer and market needs.</p>
+      <strong>ASSISTANT GENERAL MANAGER (AGM) — IT & HR ADMINISTRATION</strong>
+      <p>Working across IT management, HR administration and business operations within a real estate and eco-resort development company. Bringing technology, people operations and administrative processes together to support efficient day-to-day execution and organizational growth.</p>
+      <p><sub>IT OPERATIONS · HR ADMINISTRATION · BUSINESS SYSTEMS · ORGANIZATIONAL SUPPORT</sub></p>
     </td>
   </tr>
 </table>
