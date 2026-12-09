@@ -14,6 +14,7 @@
 <circle cx="1290" cy="250" r="190" fill="none" stroke="url(#gold)" stroke-opacity=".36" stroke-width="1.5"/>
 <circle cx="1290" cy="250" r="158" fill="none" stroke="#756448" stroke-opacity=".18" stroke-dasharray="2 12"/>
 <path d="M1110 250H1470M1290 70V430" stroke="#8C754D" stroke-opacity=".12"/>
+<image href="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mmb-emblem-transparent.png?v=20261209-mmb1" x="1125" y="175" width="330" height="162" preserveAspectRatio="xMidYMid meet"/>
 <circle cx="1290" cy="92" r="4" fill="#B98B43"><animate attributeName="opacity" values=".25;1;.25" dur="3.8s" repeatCount="indefinite"/></circle>
 <g font-family="Georgia, 'Times New Roman', serif">
  <text x="120" y="178" font-size="16" letter-spacing="7" fill="#8B692F">PERSONAL PORTFOLIO  /  DHAKA, BANGLADESH</text>
