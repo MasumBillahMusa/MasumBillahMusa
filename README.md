@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg?v=20261209-mmb1"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg?v=20261209-mmb1"/>
-  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg?v=20261209-mmb1" width="100%" alt="MD. Masum Billah — animated premium portfolio cover"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg?v=20261209-mmb2"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg?v=20261209-mmb2"/>
+  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg?v=20261209-mmb2" width="100%" alt="MD. Masum Billah — animated premium portfolio cover"/>
 </picture>
 
 <br/>
