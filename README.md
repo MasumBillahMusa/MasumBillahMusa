@@ -12,6 +12,9 @@
 [![Sindabad Host](https://img.shields.io/badge/SINDABAD_HOST-FF7A00?style=for-the-badge&logo=serverfault&logoColor=white)](https://sindabadhost.com)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/MasumBillahMusa)
 
+[![GitHub followers](https://img.shields.io/github/followers/MasumBillahMusa?label=Followers&style=flat-square&color=0B1F44&labelColor=20232A)](https://github.com/MasumBillahMusa?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=MasumBillahMusa&style=flat-square&color=FF7A00&label=PROFILE+VIEWS)
+
 Dhaka, Bangladesh
 
 </div>
@@ -120,11 +123,6 @@ My approach combines product thinking, thoughtful user experience, reliable engi
 - **AppCodera:** Modern web platforms, content management, lead workflows and custom software.
 
 ## GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MasumBillahMusa&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=FF7A00&icon_color=FF7A00&text_color=9CA3AF" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MasumBillahMusa&layout=compact&hide_border=true&theme=transparent&title_color=FF7A00&text_color=9CA3AF" alt="Most used languages" />
-</div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=MasumBillahMusa&hide_border=true&background=00000000&ring=FF7A00&fire=FF7A00&currStreakLabel=FF7A00&sideLabels=9CA3AF&dates=9CA3AF" alt="GitHub contribution streak" />
