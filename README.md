@@ -9,6 +9,8 @@
 
 <br/>
 
+<a href="https://mdmasumbillah.net"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram.svg" width="104" alt="MB monogram — Masum Billah personal brand"/></a>
+
 # MD. MASUM BILLAH <sup>(NATURE)</sup>
 
 ### TECHNOLOGY ENTREPRENEUR  ·  DIGITAL PRODUCT STRATEGIST
