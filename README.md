@@ -6,11 +6,13 @@
 
 ### Technology Entrepreneur · Full-Stack & Mobile App Developer
 
-**Building Ideas Into Digital Products.**
+<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=22&duration=2800&pause=900&color=FF7A00&center=true&vCenter=true&width=850&height=55&lines=Building+Ideas+Into+Digital+Products;Engineering+Modern+Web+%26+Mobile+Experiences;Turning+Technology+Into+Business+Value" alt="Animated professional headline" />
+
+[![AppCodera](https://img.shields.io/badge/APP_CODERA-0B1F44?style=for-the-badge&logo=googlechrome&logoColor=white)](https://appcodera.com)
+[![Sindabad Host](https://img.shields.io/badge/SINDABAD_HOST-FF7A00?style=for-the-badge&logo=serverfault&logoColor=white)](https://sindabadhost.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/MasumBillahMusa)
 
 Dhaka, Bangladesh
-
-[AppCodera](https://appcodera.com) · [Sindabad Host](https://sindabadhost.com) · [VELO](https://velo.appcodera.com) · [LinkedIn](https://www.linkedin.com/in/MasumBillahMusa)
 
 </div>
 
@@ -21,6 +23,47 @@ Dhaka, Bangladesh
 I’m a technology entrepreneur and product-focused developer working across software engineering, digital product strategy and business development. I turn ideas into practical, scalable web platforms, mobile applications and SaaS experiences.
 
 My approach combines product thinking, thoughtful user experience, reliable engineering and a clear focus on business outcomes.
+
+## Areas of Expertise
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 · Full-Stack Web Development</h3>
+      Modern, responsive web applications and business platforms using Next.js, React, TypeScript and Laravel.
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 · Mobile App Development</h3>
+      Cross-platform Android and iOS applications with Flutter, Dart and integrated backend services.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 · SaaS & Product Engineering</h3>
+      Product architecture, customer portals, admin panels, CMS solutions and scalable business workflows.
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · Backend & API Engineering</h3>
+      Laravel applications, REST APIs, database design, authentication and third-party integrations.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>05 · Real-Time Applications</h3>
+      Live voice experiences, chat, notifications and interactive features using Agora, Firebase and Laravel Reverb.
+    </td>
+    <td width="50%" valign="top">
+      <h3>06 · Cloud & Hosting Platforms</h3>
+      Hosting operations, domain services, Linux environments, cPanel/WHM and deployment workflows.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>07 · Digital Product Strategy & Business Development</h3>
+      Connecting product vision, user experience, technical delivery and commercial goals to build useful digital services.
+    </td>
+  </tr>
+</table>
 
 ## Ventures & Products
 
