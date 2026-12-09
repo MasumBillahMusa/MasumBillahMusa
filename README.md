@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg?v=20261209c"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg?v=20261209c"/>
-  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg?v=20261209c" width="100%" alt="MD. Masum Billah — animated premium portfolio cover"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg?v=20261210"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg?v=20261210"/>
+  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg?v=20261210" width="100%" alt="MD. Masum Billah — animated premium portfolio cover"/>
 </picture>
 
 <br/>
@@ -102,89 +102,17 @@ I’m comfortable working between technical teams, business stakeholders, servic
 
 ## Services & areas of expertise
 
-A visual overview of the services and professional work areas I support across technology, business operations and digital creative work.
+A focused overview of the capabilities I bring to technology, business operations and digital product delivery.
 
 <table>
-  <tr>
-    <td width="50%" valign="top" align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/web-development-dark.svg?v=20261209c"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/web-development-light.svg?v=20261209c"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/web-development-light.svg?v=20261209c" width="100%" alt="Web & Application Development"/>
-  </picture>
-  <h3>Web & Application Development</h3>
-  <p>Business websites, custom web applications, admin dashboards, APIs, databases and ongoing website improvements.</p>
-</td>
-    <td width="50%" valign="top" align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/mobile-products-dark.svg?v=20261209c"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/mobile-products-light.svg?v=20261209c"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/mobile-products-light.svg?v=20261209c" width="100%" alt="Mobile App & Product Solutions"/>
-  </picture>
-  <h3>Mobile App & Product Solutions</h3>
-  <p>Flutter-based Android and iOS experiences, product planning, MVP definition, user journeys and integrations.</p>
-</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/hosting-infrastructure-dark.svg?v=20261209c"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/hosting-infrastructure-light.svg?v=20261209c"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/hosting-infrastructure-light.svg?v=20261209c" width="100%" alt="Domains, Hosting & Infrastructure"/>
-  </picture>
-  <h3>Domains, Hosting & Infrastructure</h3>
-  <p>Domain management, hosting services, cPanel/WHM, DNS, SSL, migrations and hosting integrations.</p>
-</td>
-    <td width="50%" valign="top" align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/it-support-dark.svg?v=20261209c"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/it-support-light.svg?v=20261209c"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/it-support-light.svg?v=20261209c" width="100%" alt="IT Support & Systems"/>
-  </picture>
-  <h3>IT Support & Systems</h3>
-  <p>Business IT coordination, technical troubleshooting, system setup, website/email support and maintenance.</p>
-</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-automation-dark.svg?v=20261209c"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-automation-light.svg?v=20261209c"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-automation-light.svg?v=20261209c" width="100%" alt="Business Process & Automation"/>
-  </picture>
-  <h3>Business Process & Automation</h3>
-  <p>HR and payroll workflows, Excel automation, KPI tracking, dashboards, ERP coordination and reporting.</p>
-</td>
-    <td width="50%" valign="top" align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-development-dark.svg?v=20261209c"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-development-light.svg?v=20261209c"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-development-light.svg?v=20261209c" width="100%" alt="Business Development & Project Coordination"/>
-  </picture>
-  <h3>Business Development & Project Coordination</h3>
-  <p>Service positioning, project delivery, stakeholder coordination, client requirements and operational follow-through.</p>
-</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/creative-marketing-dark.svg?v=20261209c"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/creative-marketing-light.svg?v=20261209c"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/creative-marketing-light.svg?v=20261209c" width="100%" alt="Creative & Digital Marketing"/>
-  </picture>
-  <h3>Creative & Digital Marketing</h3>
-  <p>Digital content, motion-graphic concepts, promotional materials, brand communication and UI/UX feedback.</p>
-</td>
-    <td width="50%" valign="top" align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/technology-consulting-dark.svg?v=20261209c"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/technology-consulting-light.svg?v=20261209c"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/technology-consulting-light.svg?v=20261209c" width="100%" alt="Technology Planning & Consulting"/>
-  </picture>
-  <h3>Technology Planning & Consulting</h3>
-  <p>IT solution planning, requirements, platform roadmaps, MVP scoping, implementation guidance and handover.</p>
-</td>
-  </tr>
+<tr><td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-web-development.svg?v=20261210" width="40" align="left" alt=""/> **Web & Application Development**<br/>Business websites, custom web applications, admin dashboards, APIs and database-backed platforms.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-mobile-products.svg?v=20261210" width="40" align="left" alt=""/> **Mobile App & Product Solutions**<br/>Flutter-based Android and iOS experiences, product planning, MVP definition and integrations.</td></tr>
+<tr><td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-hosting-infrastructure.svg?v=20261210" width="40" align="left" alt=""/> **Domains, Hosting & Infrastructure**<br/>Domain management, cPanel/WHM, DNS, SSL, migrations and hosting integrations.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-it-support.svg?v=20261210" width="40" align="left" alt=""/> **IT Support & Systems**<br/>Business IT coordination, technical troubleshooting, system setup, website/email support and maintenance.</td></tr>
+<tr><td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-business-automation.svg?v=20261210" width="40" align="left" alt=""/> **Business Process & Automation**<br/>HR and payroll workflows, Excel automation, KPI tracking, dashboards, ERP coordination and reporting.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-business-development.svg?v=20261210" width="40" align="left" alt=""/> **Business Development & Project Coordination**<br/>Service positioning, project delivery, stakeholder coordination, client requirements and operational follow-through.</td></tr>
+<tr><td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-creative-marketing.svg?v=20261210" width="40" align="left" alt=""/> **Creative & Digital Marketing**<br/>Digital content, motion-graphic concepts, promotional materials, brand communication and UI/UX feedback.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-technology-consulting.svg?v=20261210" width="40" align="left" alt=""/> **Technology Planning & Consulting**<br/>IT solution planning, requirements, platform roadmaps, MVP scoping, implementation guidance and handover.</td></tr>
 </table>
 
 ## Selected projects
