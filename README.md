@@ -14,7 +14,7 @@
 
 *Bridging business, technology and creativity to build meaningful digital products, scalable platforms and better experiences.*
 
-<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=18&duration=2800&pause=850&color=D6B36A&center=true&vCenter=true&width=920&height=48&lines=Turning+ideas+into+beautiful+digital+experiences.;Building+web%2C+mobile%2C+SaaS+and+service+platforms.;Connecting+business+operations+with+technology." alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=18&duration=2800&pause=850&color=A27A32&center=true&vCenter=true&width=920&height=48&lines=Turning+ideas+into+beautiful+digital+experiences.;Building+web%2C+mobile%2C+SaaS+and+service+platforms.;Connecting+business+operations+with+technology." alt="Animated introduction"/>
 
 <br/>
 
@@ -49,8 +49,8 @@
 
 <br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/MasumBillahMusa?label=FOLLOWERS&style=flat-square&color=D6B36A&labelColor=111315)](https://github.com/MasumBillahMusa?tab=followers)
-![Profile views](https://komarev.com/ghpvc/?username=MasumBillahMusa&style=flat-square&color=B99245&label=PROFILE+VIEWS)
+[![GitHub followers](https://img.shields.io/github/followers/MasumBillahMusa?label=FOLLOWERS&style=flat-square&color=A27A32&labelColor=30343B)](https://github.com/MasumBillahMusa?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=MasumBillahMusa&style=flat-square&color=9B742F&label=PROFILE+VIEWS)
 
 <sub>DHAKA, BANGLADESH&nbsp; · &nbsp;OPEN TO MEANINGFUL COLLABORATION</sub>
 
