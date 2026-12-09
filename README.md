@@ -1,12 +1,12 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram-light.svg"/>
-  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram-light.svg" width="104" alt="MB signature monogram"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg"/>
+  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg" width="100%" alt="MD. Masum Billah — animated premium portfolio cover"/>
 </picture>
 
-# MD. MASUM BILLAH <sup>(NATURE)</sup>
+<br/>
 
 **TECHNOLOGY & OPERATIONS PROFESSIONAL&nbsp; · &nbsp; DIGITAL PRODUCT BUILDER**
 
@@ -21,29 +21,25 @@
     <td align="center" width="25%">
       <a href="https://mdmasumbillah.net">
         <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-personal.svg" width="48" alt="Personal website"/><br/>
-        <strong>PERSONAL WEBSITE</strong><br/>
-        <sub>PORTFOLIO & PROFILE</sub>
+        <strong>PERSONAL WEBSITE</strong><br/><sub>PORTFOLIO & PROFILE</sub>
       </a>
     </td>
     <td align="center" width="25%">
       <a href="https://appcodera.com">
         <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-appcodera.svg" width="48" alt="AppCodera"/><br/>
-        <strong>APPCODERA</strong><br/>
-        <sub>DIGITAL PRODUCTS</sub>
+        <strong>APPCODERA</strong><br/><sub>DIGITAL PRODUCTS</sub>
       </a>
     </td>
     <td align="center" width="25%">
       <a href="https://sindabadhost.com">
         <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-hosting.svg" width="48" alt="Sindabad Host"/><br/>
-        <strong>SINDABAD HOST</strong><br/>
-        <sub>DOMAINS & HOSTING</sub>
+        <strong>SINDABAD HOST</strong><br/><sub>DOMAINS & HOSTING</sub>
       </a>
     </td>
     <td align="center" width="25%">
       <a href="https://www.linkedin.com/in/MasumBillahMusa">
         <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-connect.svg" width="48" alt="LinkedIn"/><br/>
-        <strong>LET'S CONNECT</strong><br/>
-        <sub>LINKEDIN</sub>
+        <strong>LET'S CONNECT</strong><br/><sub>LINKEDIN</sub>
       </a>
     </td>
   </tr>
