@@ -1,38 +1,62 @@
-<!--
-  MASUM BILLAH (NATURE) — PERSONAL PORTFOLIO
-  Visual identity: Midnight Navy / Warm Orange / Editorial Minimalism
--->
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner.svg" width="100%" alt="Ideas into experiences — premium personal portfolio banner" />
+<img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner.svg" width="100%" alt="Animated premium portfolio cover — Ideas Into Experiences" />
 
 <br/>
 
-<a href="https://mdmasumbillah.net"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram.svg" width="104" alt="MB monogram — Masum Billah personal brand"/></a>
+<a href="https://mdmasumbillah.net">
+  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram.svg" width="112" alt="MB — Masum Billah personal brand logo"/>
+</a>
 
 # MD. MASUM BILLAH <sup>(NATURE)</sup>
 
-### TECHNOLOGY ENTREPRENEUR  ·  DIGITAL PRODUCT STRATEGIST
+### TECHNOLOGY ENTREPRENEUR&nbsp; · &nbsp;DIGITAL PRODUCT STRATEGIST
 
-<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=21&duration=3000&pause=1000&color=FF8A24&center=true&vCenter=true&width=900&height=52&lines=I+turn+ideas+into+digital+experiences.;I+connect+business+vision+with+technology.;I+build+across+web%2C+mobile%2C+hospitality+and+SaaS." alt="Animated professional introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=21&duration=3200&pause=1200&color=FF9A3D&center=true&vCenter=true&width=900&height=64&lines=I+turn+ideas+into+digital+experiences.;I+connect+business+vision+with+technology.;I+build+across+web%2C+mobile%2C+hospitality+and+SaaS." alt="Animated professional introduction" />
 
-<p>
-  <a href="https://mdmasumbillah.net"><img src="https://img.shields.io/badge/PERSONAL%20WEBSITE-MDMASUMBILLAH.NET-FF7A00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal website — mdmasumbillah.net"/></a>
-  <a href="https://appcodera.com"><img src="https://img.shields.io/badge/APP CODERA-0B1F44?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AppCodera"/></a>
-  <a href="https://sindabadhost.com"><img src="https://img.shields.io/badge/SINDABAD HOST-FF7A00?style=for-the-badge&logo=serverfault&logoColor=white" alt="Sindabad Host"/></a>
-  <a href="https://www.linkedin.com/in/MasumBillahMusa"><img src="https://img.shields.io/badge/LET'S CONNECT-183B68?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
+<br/>
 
-<p>
-  <img src="https://img.shields.io/github/followers/MasumBillahMusa?label=FOLLOWERS&style=flat-square&color=FF8A24&labelColor=0B1F44" alt="GitHub followers"/>
-  <img src="https://komarev.com/ghpvc/?username=MasumBillahMusa&style=flat-square&color=0B1F44&label=PROFILE+VIEWS" alt="Profile views"/>
-</p>
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://mdmasumbillah.net">
+        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-personal.svg" width="48" alt="Personal website icon"/><br/>
+        <strong>PERSONAL WEBSITE</strong><br/>
+        <sub>MDMASUMBILLAH.NET</sub>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://appcodera.com">
+        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-appcodera.svg" width="48" alt="AppCodera icon"/><br/>
+        <strong>APPCODERA</strong><br/>
+        <sub>DIGITAL PRODUCTS</sub>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://sindabadhost.com">
+        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-hosting.svg" width="48" alt="Sindabad Host icon"/><br/>
+        <strong>SINDABAD HOST</strong><br/>
+        <sub>DOMAINS & HOSTING</sub>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.linkedin.com/in/MasumBillahMusa">
+        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-connect.svg" width="48" alt="Connect icon"/><br/>
+        <strong>LET'S CONNECT</strong><br/>
+        <sub>LINKEDIN</sub>
+      </a>
+    </td>
+  </tr>
+</table>
 
-<sub>BASED IN DHAKA, BANGLADESH  ·  WORKING WITH A GLOBAL MINDSET</sub>
+<br/>
+
+[![GitHub followers](https://img.shields.io/github/followers/MasumBillahMusa?label=FOLLOWERS&style=flat-square&color=FF8A24&labelColor=0B1F44)](https://github.com/MasumBillahMusa?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=MasumBillahMusa&style=flat-square&color=0B1F44&label=PROFILE+VIEWS)
+
+<sub>BASED IN DHAKA, BANGLADESH&nbsp; · &nbsp;WORKING WITH A GLOBAL MINDSET</sub>
 
 </div>
-
 ---
 
 <div align="center">
