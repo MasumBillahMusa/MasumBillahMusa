@@ -65,53 +65,138 @@
 
 </div>
 
-## A little about me
+## Professional profile
 
-I’m **MD. Masum Billah (Nature)** — a computer engineering and IT professional working at the intersection of technology, business operations and digital product development.
+I’m **MD. Masum Billah (Nature)** — a technology and operations professional, digital product builder, full-stack and mobile application developer, and digital creative based in Dhaka, Bangladesh.
 
-I enjoy turning business requirements into practical solutions: understanding the problem, shaping the product, coordinating the people and systems involved, and improving the experience from start to finish.
+My experience brings together **IT, software and web development, hosting infrastructure, business operations, product planning, team coordination and digital communication**. I work across the full journey: understanding a business need, planning a solution, coordinating its delivery, supporting the systems behind it and improving the experience for customers and teams.
 
-As **Assistant General Manager at Rakhalia Asset Share Ltd.**, my work includes IT coordination, HR administration and business operations. Alongside this, I contribute to digital initiatives spanning software, web platforms, mobile products, hosting services and hospitality.
+I’m comfortable working between technical teams, business stakeholders, service providers and end users. My focus is practical: build reliable systems, simplify operations, strengthen digital presence and turn ideas into useful services.
 
-My approach is business-minded and detail-oriented: technology should solve a real problem, make work clearer and create value that can grow.
+## Professional experience
 
-## What I work on
+### Assistant General Manager — Rakhalia Asset Share Ltd.
+<sub>BUSINESS OPERATIONS · IT COORDINATION · REAL ESTATE & HOSPITALITY</sub>
+
+- Coordinate IT-related activities and support business systems, office technology and operational workflows.
+- Contribute to HR administration, employee records, attendance, payroll coordination and reporting processes.
+- Support sales and marketing operations, team coordination, performance monitoring, KPI tracking and management reporting.
+- Help structure business processes, internal documentation, spreadsheets and operational tools to improve accuracy and visibility.
+- Contribute to project communication, digital marketing activities and business development for real-estate and eco-resort initiatives.
+
+### Technology ventures & digital product work
+<sub>SOFTWARE · HOSTING · SAAS · WEB & MOBILE PRODUCTS</sub>
+
+- **AppCodera:** Digital product and software work covering business websites, custom web platforms, mobile experiences and application solutions.
+- **Sindabad Host:** Building a domain registration and web-hosting services business, including reseller hosting, cPanel/WHM operations, customer workflows, billing and service integrations.
+- **VELO:** Product planning and platform development for a social entertainment experience with live voice rooms, chat, virtual gifts and interactive features.
+- **Hospitality & tourism projects:** Digital experience planning for hotel, resort and tourism brands, including website presentation, enquiries and booking/reservation journeys.
+
+### Digital creative & freelance work
+<sub>DIGITAL CONTENT · BRAND PRESENTATION · MOTION GRAPHICS</sub>
+
+- Digital content creation and visual communication for online platforms.
+- Motion graphics and promotional video concepts for brands, products and campaigns.
+- Website presentation, UI/UX feedback, creative direction and digital brand consistency.
+- Marketing content, business profiles, promotional copy and social media communication.
+
+## Services & areas of expertise
+
+The following is the range of services and work areas I support through my technical, operational and creative experience.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <sub>01 / PRODUCT & BUSINESS</sub>
-      <h3>Digital Product Strategy</h3>
-      Product ideas, requirement analysis, feature planning, user journeys, roadmaps and translating business goals into workable digital solutions.
+      <sub>01 / SOFTWARE & DEVELOPMENT</sub>
+      <h3>Web & Application Development</h3>
+      - Business websites and landing pages<br/>
+      - Custom web applications and portals<br/>
+      - Admin panels, dashboards and CMS<br/>
+      - Frontend and backend development<br/>
+      - REST API development and integration<br/>
+      - Database design and application workflows<br/>
+      - Website maintenance and feature improvements
     </td>
     <td width="50%" valign="top">
-      <sub>02 / OPERATIONS</sub>
-      <h3>IT & Business Operations</h3>
-      IT coordination, process improvement, HR administration, reporting workflows, operational systems and team enablement.
+      <sub>02 / MOBILE & DIGITAL PRODUCTS</sub>
+      <h3>Mobile App & Product Solutions</h3>
+      - Cross-platform mobile app development<br/>
+      - Flutter-based Android and iOS applications<br/>
+      - Product planning and feature roadmaps<br/>
+      - MVP scoping and requirement analysis<br/>
+      - User journeys and digital experience planning<br/>
+      - Real-time chat, voice and notification concepts<br/>
+      - Third-party service and API integrations
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>03 / WEB PLATFORMS</sub>
-      <h3>Websites & Business Applications</h3>
-      Responsive websites, customer portals, admin panels, APIs, CMS workflows and service platforms.
+      <sub>03 / HOSTING & INFRASTRUCTURE</sub>
+      <h3>Domains, Hosting & Server Services</h3>
+      - Domain registration and management<br/>
+      - Shared, reseller and business hosting services<br/>
+      - cPanel and WHM administration<br/>
+      - Hosting account setup and migration<br/>
+      - DNS, SSL and website deployment support<br/>
+      - Server and hosting environment management<br/>
+      - Hosting automation and provider integrations
     </td>
     <td width="50%" valign="top">
-      <sub>04 / MOBILE & REAL-TIME</sub>
-      <h3>Connected Digital Products</h3>
-      Cross-platform mobile experiences, live voice and chat concepts, notifications, interactive features and connected services.
+      <sub>04 / IT & TECHNICAL SUPPORT</sub>
+      <h3>IT Support & Systems</h3>
+      - Business IT coordination and troubleshooting<br/>
+      - Website, email and hosting support<br/>
+      - Technical setup and configuration assistance<br/>
+      - Software and SaaS implementation support<br/>
+      - System documentation and process guidance<br/>
+      - Technology evaluation and solution planning<br/>
+      - Ongoing maintenance and issue coordination
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>05 / INFRASTRUCTURE</sub>
-      <h3>Domains, Hosting & Cloud</h3>
-      Domain services, cPanel/WHM environments, hosting operations, deployment workflows and platform integrations.
+      <sub>05 / BUSINESS SYSTEMS & OPERATIONS</sub>
+      <h3>Business Process & Automation</h3>
+      - HR administration and employee data workflows<br/>
+      - Attendance, leave and payroll reporting support<br/>
+      - Excel automation, formulas and dashboards<br/>
+      - KPI, sales and performance tracking systems<br/>
+      - ERP workflow coordination and issue reporting<br/>
+      - Operational documentation and management reports<br/>
+      - Process improvement and workflow design
     </td>
     <td width="50%" valign="top">
-      <sub>06 / CUSTOMER EXPERIENCE</sub>
-      <h3>Digital Brand & Experience</h3>
-      Website presentation, brand consistency, customer journeys, digital communication and conversion-focused experiences.
+      <sub>06 / BUSINESS DEVELOPMENT</sub>
+      <h3>Digital Business & Project Coordination</h3>
+      - Digital service and business development<br/>
+      - Product and service positioning<br/>
+      - Project coordination and delivery follow-up<br/>
+      - Sales team coordination and target monitoring<br/>
+      - Client communication and requirement gathering<br/>
+      - Real-estate, hospitality and tourism project promotion<br/>
+      - Vendor, partner and stakeholder coordination
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>07 / CREATIVE & DIGITAL MARKETING</sub>
+      <h3>Content, Branding & Motion Graphics</h3>
+      - Digital content creation<br/>
+      - Motion graphics and promotional video concepts<br/>
+      - Social media creative and campaign content<br/>
+      - Corporate profiles and presentation materials<br/>
+      - Website content and brand communication<br/>
+      - Visual direction and UI/UX feedback
+    </td>
+    <td width="50%" valign="top">
+      <sub>08 / CONSULTING & ENABLEMENT</sub>
+      <h3>Technology Planning & Support</h3>
+      - IT and software solution planning<br/>
+      - Website and platform requirement analysis<br/>
+      - Technical project scoping and MVP planning<br/>
+      - Digital workflow recommendations<br/>
+      - Team coordination and user guidance<br/>
+      - Service setup and operational handover
     </td>
   </tr>
 </table>
