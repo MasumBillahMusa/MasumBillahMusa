@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
+  <title id="title">MB monogram</title>
+  <desc id="desc">A premium MB monogram in warm gold on a midnight navy circular emblem.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE0B8"/>
+      <stop offset=".42" stop-color="#FF9A3D"/>
+      <stop offset="1" stop-color="#D95B00"/>
+    </linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#173B6A"/>
+      <stop offset="1" stop-color="#050B18"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+  <circle cx="90" cy="90" r="84" fill="url(#deep)"/>
+  <circle cx="90" cy="90" r="78" fill="none" stroke="#FFFFFF" stroke-opacity=".14" stroke-width="1"/>
+  <circle cx="90" cy="90" r="70" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-dasharray="320 120" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 90 90" to="360 90 90" dur="32s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="90" cy="90" r="58" fill="none" stroke="#FFFFFF" stroke-opacity=".09" stroke-width="1"/>
+  <path d="M47 119V61h12l18 29 18-29h12v58H94V83L77 109 60 83v36z" fill="url(#gold)"/>
+  <path d="M112 61h18c15 0 23 7 23 18 0 7-4 12-10 15 8 2 13 8 13 17 0 12-9 20-25 20h-19zm13 11v17h5c7 0 10-3 10-9s-3-8-10-8zm0 28v19h7c7 0 11-3 11-9s-4-10-11-10z" fill="#FFFFFF"/>
+  <circle cx="90" cy="19" r="3.5" fill="#FFB66D">
+    <animate attributeName="opacity" values=".35;1;.35" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+</svg>
