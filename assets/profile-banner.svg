@@ -1,38 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Masum Billah — Digital Product Builder</title>
-  <desc id="desc">A premium navy and orange abstract banner with layered flowing shapes and subtle technical grid accents.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="380" viewBox="0 0 1440 380" role="img" aria-labelledby="title desc">
+  <title id="title">Masum Billah — Independent Digital Vision</title>
+  <desc id="desc">An editorial luxury technology banner in midnight navy, electric blue and warm orange, with layered orbital geometry, fine grid lines and an illuminated horizon.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#071326"/>
-      <stop offset="0.58" stop-color="#102C55"/>
-      <stop offset="1" stop-color="#071326"/>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050B18"/>
+      <stop offset=".48" stop-color="#0B1F44"/>
+      <stop offset="1" stop-color="#07101F"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FF7A00" stop-opacity="0.08"/>
-      <stop offset="0.52" stop-color="#FF7A00" stop-opacity="0.88"/>
-      <stop offset="1" stop-color="#FFC078" stop-opacity="0.18"/>
+    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7A00" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#FF7A00"/>
+      <stop offset="1" stop-color="#FFC27A" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="glow" cx="78%" cy="18%" r="70%">
-      <stop offset="0" stop-color="#FF7A00" stop-opacity="0.24"/>
-      <stop offset="1" stop-color="#FF7A00" stop-opacity="0"/>
+    <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".06"/>
+      <stop offset=".55" stop-color="#FF8A24" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".08"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="78%" cy="45%" r="60%">
+      <stop offset="0" stop-color="#FF7A00" stop-opacity=".22"/>
+      <stop offset=".55" stop-color="#3476C8" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#07101F" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" fill="none" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1"/>
+    <pattern id="microgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#B9D2F2" stroke-opacity=".055" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.2" fill="#FF9A3D" fill-opacity=".25"/>
     </pattern>
+    <filter id="softglow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <clipPath id="clip"><rect width="1440" height="380" rx="26"/></clipPath>
   </defs>
-  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="24" fill="url(#glow)"/>
-  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
-  <path d="M0 232C180 150 300 285 490 216S820 92 1200 170V300H0Z" fill="#0B1F44" opacity="0.78"/>
-  <path d="M0 254C190 178 335 294 540 226S900 115 1200 194" fill="none" stroke="url(#accent)" stroke-width="3"/>
-  <path d="M0 275C210 205 355 300 570 245S920 150 1200 220" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
-  <circle cx="1015" cy="84" r="82" fill="none" stroke="#FF7A00" stroke-opacity="0.35" stroke-width="1.5"/>
-  <circle cx="1015" cy="84" r="58" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
-  <circle cx="1015" cy="84" r="7" fill="#FF7A00"/>
-  <path d="M1088 34l9 18 20 3-15 14 4 20-18-10-18 10 4-20-15-14 20-3z" fill="#FF7A00" opacity="0.78"/>
-  <path d="M890 250l10-20 10 20-10 20zM1135 205l7-14 7 14-7 14z" fill="#FF7A00" opacity="0.55"/>
-  <text x="72" y="112" fill="#FF9A3D" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="5">DIGITAL PRODUCT BUILDER</text>
-  <text x="70" y="166" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" letter-spacing="1">VISION. TECHNOLOGY. IMPACT.</text>
-  <text x="73" y="204" fill="#D8E3F2" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="1.2">Web  •  Mobile  •  SaaS  •  Hospitality  •  Digital Experiences</text>
-  <rect x="72" y="232" width="116" height="4" rx="2" fill="#FF7A00"/>
+  <g clip-path="url(#clip)">
+    <rect width="1440" height="380" fill="url(#night)"/>
+    <rect width="1440" height="380" fill="url(#aura)"/>
+    <rect width="1440" height="380" fill="url(#microgrid)"/>
+    <path d="M0 290C220 215 340 348 570 275S1010 155 1440 235V380H0Z" fill="#071326" opacity=".72"/>
+    <path d="M0 315C230 240 365 360 610 294S1080 188 1440 265" fill="none" stroke="url(#horizon)" stroke-width="2.5"/>
+    <path d="M0 335C260 267 395 375 650 316S1110 220 1440 290" fill="none" stroke="#C9D8ED" stroke-opacity=".16" stroke-width="1"/>
+    <path d="M0 352C250 296 440 390 690 338S1140 255 1440 316" fill="none" stroke="#FF7A00" stroke-opacity=".22" stroke-width="1"/>
+    <ellipse cx="1138" cy="170" rx="228" ry="92" fill="none" stroke="url(#orbit)" stroke-width="1.2" transform="rotate(-28 1138 170)"/>
+    <ellipse cx="1138" cy="170" rx="190" ry="70" fill="none" stroke="#DCE9FA" stroke-opacity=".19" stroke-width="1" transform="rotate(24 1138 170)"/>
+    <ellipse cx="1138" cy="170" rx="145" ry="52" fill="none" stroke="#FF7A00" stroke-opacity=".38" stroke-width="1.5" transform="rotate(-52 1138 170)"/>
+    <circle cx="1138" cy="170" r="74" fill="#FF7A00" opacity=".09" filter="url(#softglow)"/>
+    <circle cx="1138" cy="170" r="5" fill="#FF9A3D"/>
+    <circle cx="1290" cy="92" r="4" fill="#FFB66D"/>
+    <circle cx="1000" cy="258" r="3" fill="#DCE9FA" fill-opacity=".8"/>
+    <path d="M1286 77l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#FF7A00" opacity=".9"/>
+    <path d="M1350 255l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#E6EFFB" opacity=".5"/>
+    <path d="M72 74h58" stroke="#FF7A00" stroke-width="3"/>
+    <text x="72" y="111" fill="#FFAA5B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="5">A MULTIDISCIPLINARY DIGITAL JOURNEY</text>
+    <text x="68" y="178" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5">IDEAS INTO</text>
+    <text x="68" y="238" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5">EXPERIENCES<span fill="#FF8A24">.</span></text>
+    <text x="72" y="278" fill="#D5E1F1" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="1.1">TECHNOLOGY  /  HOSPITALITY  /  SAAS  /  DIGITAL BUSINESS</text>
+    <text x="1365" y="345" fill="#AFC2DB" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="3" text-anchor="end">01 — 07</text>
+    <rect x="72" y="304" width="132" height="3" rx="1.5" fill="#FF7A00"/>
+  </g>
 </svg>
