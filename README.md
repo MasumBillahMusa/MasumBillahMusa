@@ -20,7 +20,7 @@
 
 ### TECHNOLOGY ENTREPRENEUR&nbsp; · &nbsp;DIGITAL PRODUCT STRATEGIST
 
-<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=21&duration=3200&pause=1200&color=6F9997&center=true&vCenter=true&width=900&height=64&lines=I+turn+ideas+into+digital+experiences.;I+connect+business+vision+with+technology.;I+build+across+web%2C+mobile%2C+hospitality+and+SaaS." alt="Animated professional introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=21&duration=3200&pause=1200&color=8FAE91&center=true&vCenter=true&width=900&height=64&lines=I+turn+ideas+into+digital+experiences.;I+connect+business+vision+with+technology.;I+build+across+web%2C+mobile%2C+hospitality+and+SaaS." alt="Animated professional introduction" />
 
 <br/>
 
@@ -59,8 +59,8 @@
 
 <br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/MasumBillahMusa?label=FOLLOWERS&style=flat-square&color=D8C08D&labelColor=14263D)](https://github.com/MasumBillahMusa?tab=followers)
-![Profile views](https://komarev.com/ghpvc/?username=MasumBillahMusa&style=flat-square&color=14263D&label=PROFILE+VIEWS)
+[![GitHub followers](https://img.shields.io/github/followers/MasumBillahMusa?label=FOLLOWERS&style=flat-square&color=8FAE91&labelColor=244A3B)](https://github.com/MasumBillahMusa?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=MasumBillahMusa&style=flat-square&color=52745F&label=PROFILE+VIEWS)
 
 <sub>BASED IN DHAKA, BANGLADESH&nbsp; · &nbsp;WORKING WITH A GLOBAL MINDSET</sub>
 
