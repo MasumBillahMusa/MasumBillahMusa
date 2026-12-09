@@ -1,18 +1,26 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner.svg" width="100%" alt="Animated premium portfolio cover — Ideas Into Experiences" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg"/>
+  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg" width="100%" alt="Responsive animated portfolio cover — Ideas Into Experiences"/>
+</picture>
 
 <br/>
 
 <a href="https://mdmasumbillah.net">
-  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram.svg" width="112" alt="MB — Masum Billah personal brand logo"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram-light.svg"/>
+    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram-light.svg" width="112" alt="MB — Masum Billah personal brand logo"/>
+  </picture>
 </a>
 
 # MD. MASUM BILLAH <sup>(NATURE)</sup>
 
 ### TECHNOLOGY ENTREPRENEUR&nbsp; · &nbsp;DIGITAL PRODUCT STRATEGIST
 
-<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=21&duration=3200&pause=1200&color=D8C08D&center=true&vCenter=true&width=900&height=64&lines=I+turn+ideas+into+digital+experiences.;I+connect+business+vision+with+technology.;I+build+across+web%2C+mobile%2C+hospitality+and+SaaS." alt="Animated professional introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=21&duration=3200&pause=1200&color=6F9997&center=true&vCenter=true&width=900&height=64&lines=I+turn+ideas+into+digital+experiences.;I+connect+business+vision+with+technology.;I+build+across+web%2C+mobile%2C+hospitality+and+SaaS." alt="Animated professional introduction" />
 
 <br/>
 
@@ -205,7 +213,7 @@ I bring a business-first mindset, hands-on technical understanding and a strong 
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=MasumBillahMusa&hide_border=true&background=00000000&ring=D8C08D&fire=D8C08D&currStreakLabel=D8C08D&sideLabels=9CA3AF&dates=9CA3AF" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=MasumBillahMusa&hide_border=true&background=00000000&ring=C3A66C&fire=A98548&currStreakLabel=6F9997&sideLabels=526B76&dates=71858A" alt="GitHub contribution streak"/>
 
 <sub>Building, learning and improving — one commit at a time.</sub>
 
