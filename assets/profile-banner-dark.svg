@@ -1,31 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="t d">
-<title id="t">MD. Masum Billah — premium personal brand cover</title><desc id="d">Minimal luxury portfolio banner with a large metallic MB monogram, orbital gold line, professional title and restrained animated highlights.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+<title id="title">MD. Masum Billah — Signature Portfolio</title><desc id="desc">A restrained black and champagne-gold luxury portfolio cover, with no monogram on the cover.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070A11"/><stop offset=".55" stop-color="#111827"/><stop offset="1" stop-color="#080B13"/></linearGradient>
- <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF1C1"/><stop offset=".25" stop-color="#C99A48"/><stop offset=".55" stop-color="#F8DEA0"/><stop offset=".8" stop-color="#9C6B27"/><stop offset="1" stop-color="#E8C77D"/></linearGradient>
- <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset=".5" stop-color="#C7CCD5"/><stop offset="1" stop-color="#F7F3E9"/></linearGradient>
- <radialGradient id="halo"><stop stop-color="#D6AC5F" stop-opacity=".18"/><stop offset="1" stop-color="#D6AC5F" stop-opacity="0"/></radialGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#C4B17F" stroke-opacity=".08" stroke-width="1"/></pattern>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07090D"/><stop offset=".48" stop-color="#111722"/><stop offset="1" stop-color="#080B12"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF2C9"/><stop offset=".22" stop-color="#B98232"/><stop offset=".48" stop-color="#FFE5A0"/><stop offset=".72" stop-color="#9B6826"/><stop offset="1" stop-color="#F8D88D"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#C58A36" stop-opacity=".18"/><stop offset="1" stop-color="#C58A36" stop-opacity="0"/></radialGradient>
+ <pattern id="grain" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M0 90L90 0" stroke="#D9B66F" stroke-opacity=".035"/></pattern>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
 </defs>
-<rect width="1600" height="560" rx="24" fill="url(#bg)"/><rect width="1600" height="560" fill="url(#grid)"/>
-<ellipse cx="1190" cy="280" rx="430" ry="290" fill="url(#halo)"/>
-<path d="M65 72H1535M65 488H1535" stroke="url(#gold)" stroke-opacity=".42"/>
-<path d="M65 72H300" stroke="url(#gold)" stroke-width="3"/>
-<g font-family="Arial,sans-serif"><text x="112" y="168" font-size="15" font-weight="700" letter-spacing="5" fill="#7BD5E2">PERSONAL PORTFOLIO  /  DHAKA, BANGLADESH</text>
-<text x="108" y="258" font-size="59" font-weight="700" letter-spacing="1" fill="#F5F1E8">MD. MASUM BILLAH</text>
-<text x="112" y="309" font-size="17" font-weight="700" letter-spacing="5" fill="#D9B66F">TECHNOLOGY  ·  OPERATIONS  ·  DIGITAL PRODUCTS</text>
-<path d="M112 347H700" stroke="url(#gold)" stroke-width="2"/>
-<text x="112" y="397" font-size="25" font-weight="600" fill="#F3EFE6">Think bold. Build beyond.</text>
-<text x="112" y="436" font-size="16" letter-spacing="1" fill="#AEB8C8">Full-stack &amp; mobile app developer · Digital product builder</text></g>
-<g transform="translate(1125 276)">
- <circle r="206" fill="none" stroke="url(#gold)" stroke-width="2" stroke-opacity=".42"/>
- <circle r="183" fill="none" stroke="#A9B4C6" stroke-opacity=".24" stroke-dasharray="2 11"/>
- <path d="M-210 95 C-95 210 100 170 220 -40" fill="none" stroke="url(#gold)" stroke-width="8" stroke-linecap="round" filter="url(#glow)"/>
- <path d="M-200 -80 C-95 -205 130 -170 206 -35" fill="none" stroke="url(#silver)" stroke-width="3" stroke-opacity=".7"/>
- <text x="-10" y="70" text-anchor="middle" font-family="Georgia,serif" font-size="245" letter-spacing="-38" fill="url(#gold)" stroke="#9C712E" stroke-width="1">M</text>
- <text x="84" y="70" text-anchor="middle" font-family="Georgia,serif" font-size="245" letter-spacing="-32" fill="url(#silver)" stroke="#A78A50" stroke-width="1">B</text>
- <circle cx="195" cy="-145" r="7" fill="#FFF0BC" filter="url(#glow)"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+<rect width="1600" height="560" rx="24" fill="url(#bg)"/><rect width="1600" height="560" fill="url(#grain)"/>
+<ellipse cx="1300" cy="280" rx="440" ry="330" fill="url(#aura)"/>
+<path d="M0 0H390L0 280Z" fill="#FFFFFF" opacity=".025"/><path d="M1600 560H1210L1600 300Z" fill="#FFFFFF" opacity=".025"/>
+<path d="M-80 430C250 210 330 150 590 -50" fill="none" stroke="#D8A64E" stroke-opacity=".14" stroke-width="2"/>
+<path d="M1030 620C1260 420 1390 410 1680 250" fill="none" stroke="url(#gold)" stroke-opacity=".55" stroke-width="3"/>
+<path d="M1080 620C1310 430 1430 425 1680 300" fill="none" stroke="#F7D99A" stroke-opacity=".16" stroke-width="18" filter="url(#soft)"/>
+<circle cx="1290" cy="250" r="190" fill="none" stroke="url(#gold)" stroke-opacity=".26" stroke-width="1.5"/>
+<circle cx="1290" cy="250" r="158" fill="none" stroke="#D7C49A" stroke-opacity=".14" stroke-dasharray="2 12"/>
+<path d="M1110 250H1470M1290 70V430" stroke="#E4C98E" stroke-opacity=".09"/>
+<circle cx="1290" cy="92" r="4" fill="#FFE7AF"><animate attributeName="opacity" values=".25;1;.25" dur="3.8s" repeatCount="indefinite"/></circle>
+<g font-family="Georgia, 'Times New Roman', serif">
+ <text x="120" y="178" font-size="16" letter-spacing="7" fill="#C9A96B">PERSONAL PORTFOLIO  /  DHAKA, BANGLADESH</text>
+ <text x="112" y="286" font-size="76" font-weight="bold" letter-spacing="1.2" fill="#F6F1E7">MD. MASUM BILLAH</text>
+ <text x="120" y="342" font-size="19" letter-spacing="8" fill="#D9B66F">( N A T U R E )</text>
 </g>
-<text x="1480" y="525" text-anchor="end" font-family="Arial,sans-serif" font-size="11" letter-spacing="4" fill="#818C9D">BUSINESS MINDED  /  TECHNOLOGY DRIVEN</text>
+<path d="M120 380H850" stroke="url(#gold)" stroke-opacity=".7" stroke-width="1.5"/>
+<g font-family="Arial, sans-serif">
+ <text x="120" y="430" font-size="23" font-weight="600" letter-spacing="2" fill="#F1EBDD">TECHNOLOGY  ·  BUSINESS  ·  INNOVATION</text>
+ <text x="120" y="470" font-size="16" letter-spacing="1.5" fill="#AAB2BF">Technology &amp; Operations Professional  |  Digital Product Builder</text>
+ <text x="1480" y="520" text-anchor="end" font-size="11" letter-spacing="4" fill="#9C8B6B">THINK BOLD  /  BUILD BEYOND</text>
+</g>
+<path d="M70 68H390" stroke="url(#gold)" stroke-width="3"/><path d="M1210 492H1530" stroke="url(#gold)" stroke-width="2" opacity=".7"/>
 </svg>
