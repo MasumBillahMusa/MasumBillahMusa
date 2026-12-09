@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg?v=20261209b"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg?v=20261209b"/>
-  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg?v=20261209b" width="100%" alt="MD. Masum Billah — animated premium portfolio cover"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg?v=20261209c"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg?v=20261209c"/>
+  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg?v=20261209c" width="100%" alt="MD. Masum Billah — animated premium portfolio cover"/>
 </picture>
 
 <br/>
@@ -108,18 +108,18 @@ A visual overview of the services and professional work areas I support across t
   <tr>
     <td width="50%" valign="top" align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/web-development-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/web-development-light.svg"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/web-development-light.svg" width="100%" alt="Web & Application Development"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/web-development-dark.svg?v=20261209c"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/web-development-light.svg?v=20261209c"/>
+    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/web-development-light.svg?v=20261209c" width="100%" alt="Web & Application Development"/>
   </picture>
   <h3>Web & Application Development</h3>
   <p>Business websites, custom web applications, admin dashboards, APIs, databases and ongoing website improvements.</p>
 </td>
     <td width="50%" valign="top" align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/mobile-products-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/mobile-products-light.svg"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/mobile-products-light.svg" width="100%" alt="Mobile App & Product Solutions"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/mobile-products-dark.svg?v=20261209c"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/mobile-products-light.svg?v=20261209c"/>
+    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/mobile-products-light.svg?v=20261209c" width="100%" alt="Mobile App & Product Solutions"/>
   </picture>
   <h3>Mobile App & Product Solutions</h3>
   <p>Flutter-based Android and iOS experiences, product planning, MVP definition, user journeys and integrations.</p>
@@ -128,18 +128,18 @@ A visual overview of the services and professional work areas I support across t
   <tr>
     <td width="50%" valign="top" align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/hosting-infrastructure-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/hosting-infrastructure-light.svg"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/hosting-infrastructure-light.svg" width="100%" alt="Domains, Hosting & Infrastructure"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/hosting-infrastructure-dark.svg?v=20261209c"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/hosting-infrastructure-light.svg?v=20261209c"/>
+    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/hosting-infrastructure-light.svg?v=20261209c" width="100%" alt="Domains, Hosting & Infrastructure"/>
   </picture>
   <h3>Domains, Hosting & Infrastructure</h3>
   <p>Domain management, hosting services, cPanel/WHM, DNS, SSL, migrations and hosting integrations.</p>
 </td>
     <td width="50%" valign="top" align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/it-support-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/it-support-light.svg"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/it-support-light.svg" width="100%" alt="IT Support & Systems"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/it-support-dark.svg?v=20261209c"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/it-support-light.svg?v=20261209c"/>
+    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/it-support-light.svg?v=20261209c" width="100%" alt="IT Support & Systems"/>
   </picture>
   <h3>IT Support & Systems</h3>
   <p>Business IT coordination, technical troubleshooting, system setup, website/email support and maintenance.</p>
@@ -148,18 +148,18 @@ A visual overview of the services and professional work areas I support across t
   <tr>
     <td width="50%" valign="top" align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-automation-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-automation-light.svg"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-automation-light.svg" width="100%" alt="Business Process & Automation"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-automation-dark.svg?v=20261209c"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-automation-light.svg?v=20261209c"/>
+    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-automation-light.svg?v=20261209c" width="100%" alt="Business Process & Automation"/>
   </picture>
   <h3>Business Process & Automation</h3>
   <p>HR and payroll workflows, Excel automation, KPI tracking, dashboards, ERP coordination and reporting.</p>
 </td>
     <td width="50%" valign="top" align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-development-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-development-light.svg"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-development-light.svg" width="100%" alt="Business Development & Project Coordination"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-development-dark.svg?v=20261209c"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-development-light.svg?v=20261209c"/>
+    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/business-development-light.svg?v=20261209c" width="100%" alt="Business Development & Project Coordination"/>
   </picture>
   <h3>Business Development & Project Coordination</h3>
   <p>Service positioning, project delivery, stakeholder coordination, client requirements and operational follow-through.</p>
@@ -168,18 +168,18 @@ A visual overview of the services and professional work areas I support across t
   <tr>
     <td width="50%" valign="top" align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/creative-marketing-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/creative-marketing-light.svg"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/creative-marketing-light.svg" width="100%" alt="Creative & Digital Marketing"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/creative-marketing-dark.svg?v=20261209c"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/creative-marketing-light.svg?v=20261209c"/>
+    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/creative-marketing-light.svg?v=20261209c" width="100%" alt="Creative & Digital Marketing"/>
   </picture>
   <h3>Creative & Digital Marketing</h3>
   <p>Digital content, motion-graphic concepts, promotional materials, brand communication and UI/UX feedback.</p>
 </td>
     <td width="50%" valign="top" align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/technology-consulting-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/technology-consulting-light.svg"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/technology-consulting-light.svg" width="100%" alt="Technology Planning & Consulting"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/technology-consulting-dark.svg?v=20261209c"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/technology-consulting-light.svg?v=20261209c"/>
+    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/services/technology-consulting-light.svg?v=20261209c" width="100%" alt="Technology Planning & Consulting"/>
   </picture>
   <h3>Technology Planning & Consulting</h3>
   <p>IT solution planning, requirements, platform roadmaps, MVP scoping, implementation guidance and handover.</p>
