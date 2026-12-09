@@ -16,6 +16,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=21&duration=3000&pause=1000&color=FF8A24&center=true&vCenter=true&width=900&height=52&lines=I+turn+ideas+into+digital+experiences.;I+connect+business+vision+with+technology.;I+build+across+web%2C+mobile%2C+hospitality+and+SaaS." alt="Animated professional introduction" />
 
 <p>
+  <a href="https://mdmasumbillah.net"><img src="https://img.shields.io/badge/PERSONAL%20WEBSITE-MDMASUMBILLAH.NET-FF7A00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal website — mdmasumbillah.net"/></a>
   <a href="https://appcodera.com"><img src="https://img.shields.io/badge/APP CODERA-0B1F44?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AppCodera"/></a>
   <a href="https://sindabadhost.com"><img src="https://img.shields.io/badge/SINDABAD HOST-FF7A00?style=for-the-badge&logo=serverfault&logoColor=white" alt="Sindabad Host"/></a>
   <a href="https://www.linkedin.com/in/MasumBillahMusa"><img src="https://img.shields.io/badge/LET'S CONNECT-183B68?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -193,7 +194,7 @@ I bring a business-first mindset, hands-on technical understanding and a strong 
 <a href="https://www.linkedin.com/in/MasumBillahMusa"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0B1F44?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
 <a href="https://appcodera.com"><img src="https://img.shields.io/badge/VISIT_APPCODERA-FF7A00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit AppCodera"/></a>
 
-[Facebook](https://www.facebook.com/mdmasumbillah.bgd) &nbsp;·&nbsp; [X](https://x.com/masumbillahmusa) &nbsp;·&nbsp; [GitHub](https://github.com/MasumBillahMusa)
+[Personal Website](https://mdmasumbillah.net) &nbsp;·&nbsp; [Facebook](https://www.facebook.com/mdmasumbillah.bgd) &nbsp;·&nbsp; [X](https://x.com/masumbillahmusa) &nbsp;·&nbsp; [GitHub](https://github.com/MasumBillahMusa)
 
 <sub>© MD. MASUM BILLAH (NATURE) · DIGITAL PRODUCTS & BUSINESS EXPERIENCES</sub>
 
