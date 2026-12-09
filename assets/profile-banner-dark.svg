@@ -1,51 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="620" viewBox="0 0 1600 620" role="img" aria-labelledby="title desc">
-<title id="title">MD. Masum Billah — dark cosmic luxury portfolio cover</title>
-<desc id="desc">A premium cosmic identity with a royal crowned MB monogram in brushed gold and silver, animated orbital sweep and premium black-and-gold detailing, star particles and refined typography.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="620" viewBox="0 0 1600 620" role="img" aria-labelledby="t d">
+<title id="t">MD. Masum Billah — crowned MB signature cover</title><desc id="d">Premium black and brushed-gold identity with crowned silver and gold MB monogram, sweeping orbital ribbon, coding mark and name.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070707"/><stop offset=".52" stop-color="#17130D"/><stop offset="1" stop-color="#050505"/></linearGradient>
- <linearGradient id="prism" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7BD4A"/><stop offset=".48" stop-color="#FFF0C8"/><stop offset="1" stop-color="#F7BD4A"/></linearGradient>
- <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7BD4A"/><stop offset=".48" stop-color="#FFF0C8"/><stop offset="1" stop-color="#E9E7E4"/></linearGradient>
- <linearGradient id="beam"><stop stop-color="#F7BD4A" stop-opacity="0"/><stop offset=".5" stop-color="#F7BD4A" stop-opacity=".98"/><stop offset="1" stop-color="#FFF0C8" stop-opacity="0"/></linearGradient>
- <radialGradient id="nebula1"><stop stop-color="#8B5CF6" stop-opacity=".27"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
- <radialGradient id="nebula2"><stop stop-color="#42D9FF" stop-opacity=".27"/><stop offset="1" stop-color="#42D9FF" stop-opacity="0"/></radialGradient>
- <radialGradient id="nebula3"><stop stop-color="#FF69C8" stop-opacity=".20"/><stop offset="1" stop-color="#FF69C8" stop-opacity="0"/></radialGradient>
- <pattern id="stars" width="137" height="113" patternUnits="userSpaceOnUse"><circle cx="12" cy="16" r="1.1" fill="#F8F7FF" opacity=".45"/><circle cx="83" cy="41" r=".8" fill="#42D9FF" opacity=".8"/><circle cx="48" cy="91" r="1" fill="#FF69C8" opacity=".65"/><circle cx="122" cy="104" r=".7" fill="#F8F7FF" opacity=".55"/></pattern>
- <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#B6A8FF" stroke-opacity=".07"/></pattern>
- <filter id="blur"><feGaussianBlur stdDeviation="48"/></filter>
- <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <clipPath id="clip"><rect width="1600" height="620" rx="26"/></clipPath>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050608"/><stop offset=".5" stop-color="#111318"/><stop offset="1" stop-color="#030405"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6f3c08"/><stop offset=".2" stop-color="#f8c65c"/><stop offset=".42" stop-color="#fff1b8"/><stop offset=".62" stop-color="#b87519"/><stop offset=".82" stop-color="#ffe28a"/><stop offset="1" stop-color="#6e3908"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#777b82"/><stop offset=".22" stop-color="#fff"/><stop offset=".46" stop-color="#aeb2b8"/><stop offset=".7" stop-color="#f9f9f8"/><stop offset="1" stop-color="#696d75"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#d99a32" stop-opacity=".28"/><stop offset="1" stop-color="#d99a32" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grain" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M0 15L90 0M0 45L90 30M0 75L90 60" stroke="#fff" stroke-opacity=".025"/></pattern>
 </defs>
-<g clip-path="url(#clip)">
- <rect width="1600" height="620" fill="url(#bg)"/>
- <rect width="1600" height="620" fill="url(#stars)"/><rect width="1600" height="620" fill="url(#grid)"/>
- <ellipse cx="1220" cy="300" rx="450" ry="390" fill="url(#nebula1)" filter="url(#blur)"><animate attributeName="rx" values="420;470;420" dur="14s" repeatCount="indefinite"/></ellipse>
- <ellipse cx="1030" cy="250" rx="360" ry="320" fill="url(#nebula2)" filter="url(#blur)"><animate attributeName="ry" values="280;350;280" dur="18s" repeatCount="indefinite"/></ellipse>
- <ellipse cx="1390" cy="390" rx="300" ry="260" fill="url(#nebula3)" filter="url(#blur)"/>
- <path d="M70 78H1530M70 542H1530" stroke="#F8F7FF" stroke-opacity=".13"/>
- <path d="M70 78H340M1260 542H1530" stroke="url(#prism)" stroke-width="2.5"/>
- <path d="M70 78V542M1530 78V542" stroke="#F8F7FF" stroke-opacity=".07"/>
- <text x="112" y="150" fill="#42D9FF" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="6">PERSONAL PORTFOLIO  /  DHAKA, BANGLADESH</text>
- <text x="106" y="264" fill="#F8F7FF" font-family="Georgia,serif" font-size="76" letter-spacing="-3">MD. MASUM BILLAH</text>
- <text x="114" y="310" fill="#FF69C8" font-family="Arial,sans-serif" font-size="18" letter-spacing="9">( N A T U R E )</text>
- <path d="M112 350H735" stroke="#F8F7FF" stroke-opacity=".18"/>
- <text x="112" y="415" fill="#F8F7FF" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="2">THINK BOLD. BUILD BEYOND.</text>
- <text x="114" y="459" fill="#B9B8D7" font-family="Arial,sans-serif" font-size="16" letter-spacing="2.8">TECHNOLOGY  ·  OPERATIONS  ·  DIGITAL PRODUCTS</text>
- <rect x="112" y="493" width="600" height="2" fill="#F8F7FF" fill-opacity=".14"/>
- <rect x="112" y="492" width="145" height="3" fill="url(#beam)" filter="url(#glow)"><animate attributeName="x" values="112;565;112" dur="6.5s" repeatCount="indefinite"/></rect>
- <g transform="translate(1190 300)">
-  <circle r="224" fill="none" stroke="url(#gold)" stroke-opacity=".42" stroke-width="1.6"/>
-  <circle r="205" fill="none" stroke="url(#gold)" stroke-width="1.3" stroke-dasharray="2 13"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="90s" repeatCount="indefinite"/></circle>
-  <ellipse rx="208" ry="88" fill="none" stroke="url(#gold)" stroke-width="3" stroke-opacity=".88" transform="rotate(-25)"><animateTransform attributeName="transform" additive="sum" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/></ellipse>
-  <path d="M-100 -139 L-76 -111 L-54 -145 L-27 -111 L0 -176 L27 -111 L54 -145 L76 -111 L100 -139 L82 -70 Q0 -38 -82 -70Z" fill="url(#gold)" stroke="#F7BD4A" stroke-width="3" filter="url(#glow)"/>
-  <path d="M-73 -77 Q0 -105 73 -77" fill="none" stroke="#FFF0C8" stroke-width="4" stroke-linecap="round"/>
-  <path d="M0 -192 L25 -158 L0 -124 L-25 -158Z" fill="url(#gold)" stroke="#FFF0C8" stroke-width="2"><animate attributeName="opacity" values=".75;1;.75" dur="3s" repeatCount="indefinite"/></path>
-  <text x="-8" y="55" text-anchor="middle" font-family="Georgia,serif" font-size="180" font-weight="bold" letter-spacing="-24" fill="url(#gold)" stroke="#E9E7E4" stroke-width="1.1" paint-order="stroke" filter="url(#glow)">M<tspan dx="-12" dy="27" font-size="145" fill="#E9E7E4" stroke="#F7BD4A">B</tspan></text>
-  <path d="M-190 86 C-100 145 68 76 191 -44" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" filter="url(#glow)"><animate attributeName="stroke-dasharray" values="0 520;300 220;0 520" dur="7s" repeatCount="indefinite"/></path>
-  <path d="M-58 126H-20 M20 126H58" stroke="url(#gold)" stroke-width="2"/>
-  <text x="0" y="137" text-anchor="middle" fill="url(#gold)" font-family="Arial,sans-serif" font-size="29" font-weight="bold" letter-spacing="-2">&lt;/&gt;</text>
-  <text x="0" y="180" text-anchor="middle" fill="#FFF4DE" font-family="Georgia,serif" font-size="19" letter-spacing="2.2">MD. MASUM BILLAH</text>
-  <text x="0" y="207" text-anchor="middle" fill="#D8CBB3" font-family="Arial,sans-serif" font-size="10" letter-spacing="4.5">TECHNOLOGY  •  BUSINESS  •  INNOVATION</text>
-  <circle cx="0" cy="-224" r="4.5" fill="#F7BD4A" filter="url(#glow)"><animate attributeName="r" values="3;6;3" dur="2.6s" repeatCount="indefinite"/></circle>
- </g>
- <text x="1488" y="582" text-anchor="end" fill="#B9B8D7" font-family="Arial,sans-serif" font-size="11" letter-spacing="2.8">BUSINESS MINDED  /  TECHNOLOGY DRIVEN</text>
-</g></svg>
+<rect width="1600" height="620" fill="url(#bg)"/><rect width="1600" height="620" fill="url(#grain)"/>
+<ellipse cx="800" cy="310" rx="570" ry="330" fill="url(#halo)"/>
+<path d="M0 0H1600M0 619H1600" stroke="url(#gold)" stroke-opacity=".55" stroke-width="2"/>
+<path d="M0 0L270 0 0 210M1600 620H1320L1600 410" fill="none" stroke="url(#gold)" stroke-width="3" opacity=".8"/>
+<path d="M0 0L90 0 0 110M1600 620L1510 620 1600 510" fill="none" stroke="#777b82" stroke-opacity=".3" stroke-width="16"/>
+<g transform="translate(800 285)">
+ <circle r="220" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".75"/>
+ <circle r="205" fill="none" stroke="#e8bd62" stroke-opacity=".28" stroke-dasharray="2 13" stroke-width="2"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="80s" repeatCount="indefinite"/></circle>
+ <path d="M-160 -104L-125 -153 -95 -113 -54 -170 0 -111 54 -170 95 -113 125 -153 160 -104 127 -28Q0 -72 -127 -28Z" fill="url(#gold)" stroke="#fff0bd" stroke-width="3" filter="url(#glow)"/>
+ <path d="M-122 -42Q0 -100 122 -42" fill="none" stroke="#fff0bd" stroke-width="7"/>
+ <path d="M-24 -171L0 -224 24 -171 0 -132Z" fill="url(#gold)" stroke="#fff0bd" stroke-width="3"/>
+ <text x="-8" y="92" text-anchor="middle" font-family="Georgia,serif" font-size="286" letter-spacing="-36" fill="url(#silver)" stroke="#fff" stroke-opacity=".55" stroke-width="1">M<tspan dx="-28" dy="34" fill="url(#gold)">B</tspan></text>
+ <path d="M-265 70C-170 220 165 195 300 -5C380 -125 270 -225 80 -185" fill="none" stroke="url(#gold)" stroke-width="14" stroke-linecap="round" filter="url(#glow)"><animate attributeName="stroke-dasharray" values="20 1000;500 1000;20 1000" dur="7s" repeatCount="indefinite"/></path>
+ <path d="M-250 80C-120 165 125 155 255 8" fill="none" stroke="#fff0bd" stroke-width="2" opacity=".8"/>
+</g>
+<g text-anchor="middle">
+ <text x="800" y="500" fill="url(#silver)" font-family="Georgia,serif" font-size="54" letter-spacing="5">MD. MASUM BILLAH</text>
+ <path d="M390 525H670M930 525H1210" stroke="url(#gold)" stroke-width="2"/>
+ <text x="800" y="535" fill="url(#gold)" font-family="Arial,sans-serif" font-size="24" letter-spacing="7">&lt;/&gt;</text>
+ <text x="800" y="575" fill="#f0e7d3" font-family="Arial,sans-serif" font-size="18" letter-spacing="8">TECHNOLOGY  •  BUSINESS  •  INNOVATION</text>
+</g>
+<path d="M220 590H1380" stroke="url(#gold)" stroke-opacity=".45"><animate attributeName="stroke-opacity" values=".15;.8;.15" dur="4s" repeatCount="indefinite"/></path>
+<circle cx="800" cy="590" r="4" fill="#ffe28a" filter="url(#glow)"><animate attributeName="r" values="3;9;3" dur="3s" repeatCount="indefinite"/></circle>
+</svg>
