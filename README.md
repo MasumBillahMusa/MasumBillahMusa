@@ -20,7 +20,7 @@
 
 ### TECHNOLOGY ENTREPRENEUR&nbsp; · &nbsp;DIGITAL PRODUCT STRATEGIST
 
-<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=21&duration=3200&pause=1200&color=8FAE91&center=true&vCenter=true&width=900&height=64&lines=I+turn+ideas+into+digital+experiences.;I+connect+business+vision+with+technology.;I+build+across+web%2C+mobile%2C+hospitality+and+SaaS." alt="Animated professional introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=21&duration=3200&pause=1200&color=9CCBFF&center=true&vCenter=true&width=900&height=64&lines=I+turn+ideas+into+digital+experiences.;I+connect+business+vision+with+technology.;I+build+across+web%2C+mobile%2C+hospitality+and+SaaS." alt="Animated professional introduction" />
 
 <br/>
 
@@ -59,8 +59,8 @@
 
 <br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/MasumBillahMusa?label=FOLLOWERS&style=flat-square&color=8FAE91&labelColor=244A3B)](https://github.com/MasumBillahMusa?tab=followers)
-![Profile views](https://komarev.com/ghpvc/?username=MasumBillahMusa&style=flat-square&color=52745F&label=PROFILE+VIEWS)
+[![GitHub followers](https://img.shields.io/github/followers/MasumBillahMusa?label=FOLLOWERS&style=flat-square&color=9CCBFF&labelColor=244A3B)](https://github.com/MasumBillahMusa?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=MasumBillahMusa&style=flat-square&color=477FEA&label=PROFILE+VIEWS)
 
 <sub>BASED IN DHAKA, BANGLADESH&nbsp; · &nbsp;WORKING WITH A GLOBAL MINDSET</sub>
 
@@ -213,7 +213,7 @@ I bring a business-first mindset, hands-on technical understanding and a strong 
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=MasumBillahMusa&hide_border=true&background=00000000&ring=C3A66C&fire=A98548&currStreakLabel=6F9997&sideLabels=526B76&dates=71858A" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=MasumBillahMusa&hide_border=true&background=00000000&ring=D9B56F&fire=72DFFF&currStreakLabel=9B83F5&sideLabels=7894C7&dates=9AA9C8" alt="GitHub contribution streak"/>
 
 <sub>Building, learning and improving — one commit at a time.</sub>
 
@@ -227,8 +227,8 @@ I bring a business-first mindset, hands-on technical understanding and a strong 
 
 **For ambitious ideas, meaningful collaborations and digital products built with purpose.**
 
-<a href="https://www.linkedin.com/in/MasumBillahMusa"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-14263D?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-<a href="https://appcodera.com"><img src="https://img.shields.io/badge/VISIT_APPCODERA-B99A62?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit AppCodera"/></a>
+<a href="https://www.linkedin.com/in/MasumBillahMusa"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-111C38?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="https://appcodera.com"><img src="https://img.shields.io/badge/VISIT_APPCODERA-477FEA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit AppCodera"/></a>
 
 [Personal Website](https://mdmasumbillah.net) &nbsp;·&nbsp; [Facebook](https://www.facebook.com/mdmasumbillah.bgd) &nbsp;·&nbsp; [X](https://x.com/masumbillahmusa) &nbsp;·&nbsp; [GitHub](https://github.com/MasumBillahMusa)
 
