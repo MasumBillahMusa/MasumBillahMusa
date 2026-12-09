@@ -1,20 +1,18 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg"/>
-  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg" width="100%" alt="MD. Masum Billah — animated premium personal portfolio banner"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram-light.svg"/>
+  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram-light.svg" width="104" alt="MB signature monogram"/>
 </picture>
-
-<br/>
 
 # MD. MASUM BILLAH <sup>(NATURE)</sup>
 
-**TECHNOLOGY & OPERATIONS PROFESSIONAL&nbsp; · &nbsp;DIGITAL PRODUCT BUILDER**
+**TECHNOLOGY & OPERATIONS PROFESSIONAL&nbsp; · &nbsp; DIGITAL PRODUCT BUILDER**
 
-*Bridging business, technology and creativity to build meaningful digital products, scalable platforms and better experiences.*
+*Bridging business, technology and creativity to build meaningful products and better digital experiences.*
 
-<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=18&duration=2800&pause=850&color=A27A32&center=true&vCenter=true&width=920&height=48&lines=Turning+ideas+into+beautiful+digital+experiences.;Building+web%2C+mobile%2C+SaaS+and+service+platforms.;Connecting+business+operations+with+technology." alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=18&duration=3000&pause=1000&color=A9823D&center=true&vCenter=true&width=920&height=48&lines=Turning+ideas+into+beautiful+digital+experiences.;Building+web%2C+mobile%2C+SaaS+and+service+platforms.;Connecting+business+operations+with+technology." alt="Animated introduction"/>
 
 <br/>
 
@@ -22,26 +20,30 @@
   <tr>
     <td align="center" width="25%">
       <a href="https://mdmasumbillah.net">
-        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-personal.svg" width="42" alt="Personal website"/><br/>
-        <strong>PERSONAL WEBSITE</strong><br/><sub>PORTFOLIO & PROFILE</sub>
+        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-personal.svg" width="48" alt="Personal website"/><br/>
+        <strong>PERSONAL WEBSITE</strong><br/>
+        <sub>PORTFOLIO & PROFILE</sub>
       </a>
     </td>
     <td align="center" width="25%">
       <a href="https://appcodera.com">
-        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-appcodera.svg" width="42" alt="AppCodera"/><br/>
-        <strong>APPCODERA</strong><br/><sub>DIGITAL PRODUCTS</sub>
+        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-appcodera.svg" width="48" alt="AppCodera"/><br/>
+        <strong>APPCODERA</strong><br/>
+        <sub>DIGITAL PRODUCTS</sub>
       </a>
     </td>
     <td align="center" width="25%">
       <a href="https://sindabadhost.com">
-        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-hosting.svg" width="42" alt="Sindabad Host"/><br/>
-        <strong>SINDABAD HOST</strong><br/><sub>DOMAINS & HOSTING</sub>
+        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-hosting.svg" width="48" alt="Sindabad Host"/><br/>
+        <strong>SINDABAD HOST</strong><br/>
+        <sub>DOMAINS & HOSTING</sub>
       </a>
     </td>
     <td align="center" width="25%">
       <a href="https://www.linkedin.com/in/MasumBillahMusa">
-        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-connect.svg" width="42" alt="LinkedIn"/><br/>
-        <strong>LET'S CONNECT</strong><br/><sub>LINKEDIN</sub>
+        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-connect.svg" width="48" alt="LinkedIn"/><br/>
+        <strong>LET'S CONNECT</strong><br/>
+        <sub>LINKEDIN</sub>
       </a>
     </td>
   </tr>
@@ -49,8 +51,8 @@
 
 <br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/MasumBillahMusa?label=FOLLOWERS&style=flat-square&color=A27A32&labelColor=30343B)](https://github.com/MasumBillahMusa?tab=followers)
-![Profile views](https://komarev.com/ghpvc/?username=MasumBillahMusa&style=flat-square&color=9B742F&label=PROFILE+VIEWS)
+[![GitHub followers](https://img.shields.io/github/followers/MasumBillahMusa?label=FOLLOWERS&style=flat-square&color=A9823D&labelColor=34312B)](https://github.com/MasumBillahMusa?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=MasumBillahMusa&style=flat-square&color=98713A&label=PROFILE+VIEWS)
 
 <sub>DHAKA, BANGLADESH&nbsp; · &nbsp;OPEN TO MEANINGFUL COLLABORATION</sub>
 
