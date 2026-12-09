@@ -3,40 +3,58 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg"/>
-  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg" width="100%" alt="MD. Masum Billah — premium personal identity cover"/>
+  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg" width="100%" alt="MD. Masum Billah — animated premium personal portfolio banner"/>
 </picture>
 
 <br/>
 
-<a href="https://mdmasumbillah.net">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram-light.svg"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram-dark.svg" width="88" alt="MB luxury monogram"/>
-  </picture>
-</a>
-
 # MD. MASUM BILLAH <sup>(NATURE)</sup>
 
-**TECHNOLOGY & OPERATIONS PROFESSIONAL · DIGITAL PRODUCT BUILDER**
+**TECHNOLOGY & OPERATIONS PROFESSIONAL&nbsp; · &nbsp;DIGITAL PRODUCT BUILDER**
 
 *Bridging business, technology and creativity to build meaningful digital products, scalable platforms and better experiences.*
 
+<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=18&duration=2800&pause=850&color=D6B36A&center=true&vCenter=true&width=920&height=48&lines=Turning+ideas+into+beautiful+digital+experiences.;Building+web%2C+mobile%2C+SaaS+and+service+platforms.;Connecting+business+operations+with+technology." alt="Animated introduction"/>
+
 <br/>
 
-<a href="https://mdmasumbillah.net">PERSONAL WEBSITE</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/MasumBillahMusa">LINKEDIN</a> &nbsp;·&nbsp;
-<a href="mailto:hello@mdmasumbillah.net">EMAIL</a>
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://mdmasumbillah.net">
+        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-personal.svg" width="42" alt="Personal website"/><br/>
+        <strong>PERSONAL WEBSITE</strong><br/><sub>PORTFOLIO & PROFILE</sub>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://appcodera.com">
+        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-appcodera.svg" width="42" alt="AppCodera"/><br/>
+        <strong>APPCODERA</strong><br/><sub>DIGITAL PRODUCTS</sub>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://sindabadhost.com">
+        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-hosting.svg" width="42" alt="Sindabad Host"/><br/>
+        <strong>SINDABAD HOST</strong><br/><sub>DOMAINS & HOSTING</sub>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.linkedin.com/in/MasumBillahMusa">
+        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-connect.svg" width="42" alt="LinkedIn"/><br/>
+        <strong>LET'S CONNECT</strong><br/><sub>LINKEDIN</sub>
+      </a>
+    </td>
+  </tr>
+</table>
 
-<br/><br/>
+<br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/MasumBillahMusa?label=FOLLOWERS&style=flat-square&color=D6B36A&labelColor=151515)](https://github.com/MasumBillahMusa?tab=followers)
+[![GitHub followers](https://img.shields.io/github/followers/MasumBillahMusa?label=FOLLOWERS&style=flat-square&color=D6B36A&labelColor=111315)](https://github.com/MasumBillahMusa?tab=followers)
 ![Profile views](https://komarev.com/ghpvc/?username=MasumBillahMusa&style=flat-square&color=B99245&label=PROFILE+VIEWS)
 
-<sub>DHAKA, BANGLADESH · OPEN TO MEANINGFUL COLLABORATION</sub>
+<sub>DHAKA, BANGLADESH&nbsp; · &nbsp;OPEN TO MEANINGFUL COLLABORATION</sub>
 
 </div>
-
 ---
 
 <div align="center">
