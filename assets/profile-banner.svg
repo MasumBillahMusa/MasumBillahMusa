@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Masum Billah — Digital Product Builder</title>
+  <desc id="desc">A premium navy and orange abstract banner with layered flowing shapes and subtle technical grid accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071326"/>
+      <stop offset="0.58" stop-color="#102C55"/>
+      <stop offset="1" stop-color="#071326"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7A00" stop-opacity="0.08"/>
+      <stop offset="0.52" stop-color="#FF7A00" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#FFC078" stop-opacity="0.18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="18%" r="70%">
+      <stop offset="0" stop-color="#FF7A00" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#FF7A00" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#glow)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+  <path d="M0 232C180 150 300 285 490 216S820 92 1200 170V300H0Z" fill="#0B1F44" opacity="0.78"/>
+  <path d="M0 254C190 178 335 294 540 226S900 115 1200 194" fill="none" stroke="url(#accent)" stroke-width="3"/>
+  <path d="M0 275C210 205 355 300 570 245S920 150 1200 220" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="1015" cy="84" r="82" fill="none" stroke="#FF7A00" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="1015" cy="84" r="58" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+  <circle cx="1015" cy="84" r="7" fill="#FF7A00"/>
+  <path d="M1088 34l9 18 20 3-15 14 4 20-18-10-18 10 4-20-15-14 20-3z" fill="#FF7A00" opacity="0.78"/>
+  <path d="M890 250l10-20 10 20-10 20zM1135 205l7-14 7 14-7 14z" fill="#FF7A00" opacity="0.55"/>
+  <text x="72" y="112" fill="#FF9A3D" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="5">DIGITAL PRODUCT BUILDER</text>
+  <text x="70" y="166" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" letter-spacing="1">VISION. TECHNOLOGY. IMPACT.</text>
+  <text x="73" y="204" fill="#D8E3F2" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="1.2">Web  •  Mobile  •  SaaS  •  Hospitality  •  Digital Experiences</text>
+  <rect x="72" y="232" width="116" height="4" rx="2" fill="#FF7A00"/>
+</svg>
