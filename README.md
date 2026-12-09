@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner.svg" width="100%" alt="Premium navy and orange digital product banner" />
+
 # MD. MASUM BILLAH (NATURE)
 
 ### Technology Entrepreneur · Digital Product Strategist · Full-Stack & Mobile App Developer
@@ -70,37 +72,45 @@ I combine a business-minded perspective with hands-on technical understanding to
   </tr>
 </table>
 
-## Selected Work & Digital Projects
+## Selected Portfolio
 
-A selection of digital products, platforms and business experiences I have worked on or helped shape.
+A selection of websites, digital products and business platforms I have worked on, helped shape or supported through product planning, design direction, development and business execution.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://grandhaorika.com/">Grand Haorika</a></h3>
       <strong>Hospitality · Resort · Tourism</strong>
-      <p>A resort and destination-focused digital experience, with an emphasis on premium presentation, seasonal storytelling and showcasing the destination.</p>
-      <sub>HOSPITALITY BRANDING · DESTINATION STORYTELLING · WEB EXPERIENCE</sub>
+      <p>A resort and destination-focused digital experience, showcasing the destination through premium presentation and seasonal storytelling.</p>
+      <sub>WEBSITE EXPERIENCE · DESTINATION STORYTELLING · HOSPITALITY</sub>
+      <br/><br/>
+      <a href="https://grandhaorika.com/">Visit Website ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://iconiclandmarkltd.com/">Iconic Landmark Ltd.</a></h3>
       <strong>Hotels · Resorts · Hospitality</strong>
-      <p>A hospitality company website concept focused on a polished property showcase and guest enquiry, automatic booking and manual reservation journeys.</p>
-      <sub>HOTEL & RESORT WEBSITE · BOOKING EXPERIENCE · GUEST JOURNEY</sub>
+      <p>A hospitality website project focused on premium property presentation, guest enquiries and booking/reservation journeys.</p>
+      <sub>WEBSITE STRATEGY · HOTEL & RESORT EXPERIENCE · RESERVATIONS</sub>
+      <br/><br/>
+      <a href="https://iconiclandmarkltd.com/">Visit Website ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://velo.appcodera.com">VELO</a></h3>
       <strong>Social · Entertainment · Mobile</strong>
-      <p>A social entertainment product featuring live voice rooms, video, multiplayer games, virtual gifts, coins and messaging.</p>
-      <sub>REAL-TIME APPLICATIONS · MOBILE PRODUCT · SOCIAL EXPERIENCES</sub>
+      <p>A social entertainment product with live voice rooms, video, multiplayer games, virtual gifts, coins, chat and interactive experiences.</p>
+      <sub>PRODUCT STRATEGY · REAL-TIME FEATURES · MOBILE APP</sub>
+      <br/><br/>
+      <a href="https://velo.appcodera.com">Explore VELO ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://sindabadhost.com">Sindabad Host</a></h3>
       <strong>Hosting · Domains · SaaS</strong>
       <p>A domain and web hosting platform with customer-facing services, account workflows and hosting infrastructure integrations.</p>
-      <sub>WEB HOSTING · DOMAIN SERVICES · CUSTOMER PORTAL · WHM/CPANEL</sub>
+      <sub>PLATFORM DEVELOPMENT · HOSTING · CUSTOMER PORTAL</sub>
+      <br/><br/>
+      <a href="https://sindabadhost.com">Visit Website ↗</a>
     </td>
   </tr>
   <tr>
@@ -109,6 +119,8 @@ A selection of digital products, platforms and business experiences I have worke
       <strong>Software · Digital Products</strong>
       <p>A software and digital product initiative focused on modern web experiences, custom platforms and business solutions.</p>
       <sub>SOFTWARE DEVELOPMENT · PRODUCT ENGINEERING · DIGITAL SOLUTIONS</sub>
+      <br/><br/>
+      <a href="https://appcodera.com">Visit Website ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3>Rakhalia Asset Share Ltd.</h3>
