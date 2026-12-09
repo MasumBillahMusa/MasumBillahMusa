@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg"/>
-  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-light.svg" width="100%" alt="Masum Billah — Think Bold. Build Beyond."/>
+  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg" width="100%" alt="MD. Masum Billah — premium personal identity cover"/>
 </picture>
 
 <br/>
@@ -12,59 +12,28 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram-light.svg"/>
-    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram-light.svg" width="112" alt="MB signature monogram"/>
+    <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/mb-monogram-dark.svg" width="88" alt="MB luxury monogram"/>
   </picture>
 </a>
 
 # MD. MASUM BILLAH <sup>(NATURE)</sup>
 
-### TECHNOLOGY & OPERATIONS PROFESSIONAL&nbsp; · &nbsp;DIGITAL PRODUCT BUILDER
+**TECHNOLOGY & OPERATIONS PROFESSIONAL · DIGITAL PRODUCT BUILDER**
 
-**Bridging business needs and technology to create useful products, reliable systems and better experiences.**
-
-<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=20&duration=3200&pause=1200&color=E21B2D&center=true&vCenter=true&width=900&height=64&lines=Turning+ideas+into+practical+digital+experiences.;Connecting+business+operations+with+technology.;Building+web%2C+mobile%2C+SaaS+and+service+platforms." alt="Professional introduction"/>
+*Bridging business, technology and creativity to build meaningful digital products, scalable platforms and better experiences.*
 
 <br/>
 
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <a href="https://mdmasumbillah.net">
-        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-personal.svg" width="44" alt="Personal website"/><br/>
-        <strong>PERSONAL WEBSITE</strong><br/>
-        <sub>PORTFOLIO & PROFILE</sub>
-      </a>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://appcodera.com">
-        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-appcodera.svg" width="44" alt="AppCodera"/><br/>
-        <strong>APPCODERA</strong><br/>
-        <sub>DIGITAL PRODUCTS</sub>
-      </a>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://sindabadhost.com">
-        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-hosting.svg" width="44" alt="Sindabad Host"/><br/>
-        <strong>SINDABAD HOST</strong><br/>
-        <sub>DOMAINS & HOSTING</sub>
-      </a>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://www.linkedin.com/in/MasumBillahMusa">
-        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-connect.svg" width="44" alt="LinkedIn"/><br/>
-        <strong>LET'S CONNECT</strong><br/>
-        <sub>LINKEDIN</sub>
-      </a>
-    </td>
-  </tr>
-</table>
+<a href="https://mdmasumbillah.net">PERSONAL WEBSITE</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/MasumBillahMusa">LINKEDIN</a> &nbsp;·&nbsp;
+<a href="mailto:hello@mdmasumbillah.net">EMAIL</a>
 
-<br/>
+<br/><br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/MasumBillahMusa?label=FOLLOWERS&style=flat-square&color=FFFFFF&labelColor=111315)](https://github.com/MasumBillahMusa?tab=followers)
-![Profile views](https://komarev.com/ghpvc/?username=MasumBillahMusa&style=flat-square&color=D9152B&label=PROFILE+VIEWS)
+[![GitHub followers](https://img.shields.io/github/followers/MasumBillahMusa?label=FOLLOWERS&style=flat-square&color=D6B36A&labelColor=151515)](https://github.com/MasumBillahMusa?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=MasumBillahMusa&style=flat-square&color=B99245&label=PROFILE+VIEWS)
 
-<sub>DHAKA, BANGLADESH&nbsp; · &nbsp;OPEN TO MEANINGFUL COLLABORATION</sub>
+<sub>DHAKA, BANGLADESH · OPEN TO MEANINGFUL COLLABORATION</sub>
 
 </div>
 
@@ -72,128 +41,124 @@
 
 <div align="center">
 
-**BUSINESS OPERATIONS&nbsp; × &nbsp;TECHNOLOGY&nbsp; × &nbsp;DIGITAL EXPERIENCES**
+**BUSINESS OPERATIONS** &nbsp; × &nbsp; **TECHNOLOGY** &nbsp; × &nbsp; **DIGITAL EXPERIENCES**
 
 </div>
 
-## About
+## A little about me
 
 I’m **MD. Masum Billah (Nature)** — a computer engineering and IT professional working at the intersection of technology, business operations and digital product development.
 
 I enjoy turning business requirements into practical solutions: understanding the problem, shaping the product, coordinating the people and systems involved, and improving the experience from start to finish.
 
-In my role as **Assistant General Manager at Rakhalia Asset Share Ltd.**, my work includes IT coordination, HR administration and business operations. Alongside this, I contribute to digital initiatives spanning software, web platforms, mobile products, hosting services and hospitality.
+As **Assistant General Manager at Rakhalia Asset Share Ltd.**, my work includes IT coordination, HR administration and business operations. Alongside this, I contribute to digital initiatives spanning software, web platforms, mobile products, hosting services and hospitality.
 
 My approach is business-minded and detail-oriented: technology should solve a real problem, make work clearer and create value that can grow.
 
-## What I Work On
+## What I work on
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><sub>01 / PRODUCT & BUSINESS</sub></strong>
+      <sub>01 / PRODUCT & BUSINESS</sub>
       <h3>Digital Product Strategy</h3>
       Product ideas, requirement analysis, feature planning, user journeys, roadmaps and translating business goals into workable digital solutions.
     </td>
     <td width="50%" valign="top">
-      <strong><sub>02 / OPERATIONS</sub></strong>
+      <sub>02 / OPERATIONS</sub>
       <h3>IT & Business Operations</h3>
       IT coordination, process improvement, HR administration, reporting workflows, operational systems and team enablement.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><sub>03 / WEB PLATFORMS</sub></strong>
+      <sub>03 / WEB PLATFORMS</sub>
       <h3>Websites & Business Applications</h3>
       Responsive websites, customer portals, admin panels, APIs, CMS workflows and service platforms.
     </td>
     <td width="50%" valign="top">
-      <strong><sub>04 / MOBILE & REAL-TIME</sub></strong>
+      <sub>04 / MOBILE & REAL-TIME</sub>
       <h3>Connected Digital Products</h3>
       Cross-platform mobile experiences, live voice and chat concepts, notifications, interactive features and connected services.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><sub>05 / INFRASTRUCTURE</sub></strong>
+      <sub>05 / INFRASTRUCTURE</sub>
       <h3>Domains, Hosting & Cloud</h3>
       Domain services, cPanel/WHM environments, hosting operations, deployment workflows and platform integrations.
     </td>
     <td width="50%" valign="top">
-      <strong><sub>06 / CUSTOMER EXPERIENCE</sub></strong>
+      <sub>06 / CUSTOMER EXPERIENCE</sub>
       <h3>Digital Brand & Experience</h3>
       Website presentation, brand consistency, customer journeys, digital communication and conversion-focused experiences.
     </td>
   </tr>
 </table>
 
-## Selected Projects & Initiatives
-
-A selection of products, platforms and business initiatives I work on or contribute to across different industries.
+## Selected projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>01 · AppCodera</h3>
-      <strong>SOFTWARE & DIGITAL PRODUCTS</strong>
+      <sub>SOFTWARE & DIGITAL PRODUCTS</sub>
       <p>A digital product and software initiative focused on business websites, custom platforms, application experiences and practical technology solutions.</p>
-      <p><a href="https://appcodera.com/">VISIT APPCODERA ↗</a></p>
+      <a href="https://appcodera.com/">VISIT APPCODERA ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3>02 · Sindabad Host</h3>
-      <strong>DOMAINS, HOSTING & INFRASTRUCTURE</strong>
+      <sub>DOMAINS, HOSTING & INFRASTRUCTURE</sub>
       <p>A hosting and domain services brand being developed for a global customer base, with customer-facing services, account workflows and hosting infrastructure integrations.</p>
-      <p><a href="https://sindabadhost.com/">VISIT SINDABAD HOST ↗</a></p>
+      <a href="https://sindabadhost.com/">VISIT SINDABAD HOST ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>03 · VELO</h3>
-      <strong>SOCIAL ENTERTAINMENT & MOBILE</strong>
+      <sub>SOCIAL ENTERTAINMENT & MOBILE</sub>
       <p>A social entertainment product initiative combining live voice rooms, chat, virtual gifts, interactive games and community experiences.</p>
-      <p><a href="https://velo.appcodera.com/">EXPLORE VELO ↗</a></p>
+      <a href="https://velo.appcodera.com/">EXPLORE VELO ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3>04 · Grand Haorika</h3>
-      <strong>HOSPITALITY, RESORT & TOURISM</strong>
+      <sub>HOSPITALITY, RESORT & TOURISM</sub>
       <p>A hospitality and resort digital experience focused on destination discovery, seasonal storytelling, visual presentation and guest engagement.</p>
-      <p><a href="https://grandhaorika.com/">EXPLORE GRAND HAORIKA ↗</a></p>
+      <a href="https://grandhaorika.com/">EXPLORE GRAND HAORIKA ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>05 · Iconic Landmark Ltd.</h3>
-      <strong>HOTELS, RESORTS & GUEST EXPERIENCE</strong>
+      <sub>HOTELS, RESORTS & GUEST EXPERIENCE</sub>
       <p>A hospitality website initiative centred on premium property presentation, guest enquiries and convenient booking and reservation journeys.</p>
-      <p><a href="https://iconiclandmarkltd.com/">EXPLORE PROJECT ↗</a></p>
+      <a href="https://iconiclandmarkltd.com/">EXPLORE PROJECT ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3>06 · Rakhalia Asset Share Ltd.</h3>
-      <strong>REAL ESTATE & BUSINESS OPERATIONS</strong>
+      <sub>REAL ESTATE & BUSINESS OPERATIONS</sub>
       <p>Working across IT coordination, HR administration and business operations for a real estate and eco-resort development company.</p>
-      <p><a href="https://rakhaliaasset.com/">VISIT RAKHALIA ↗</a></p>
+      <a href="https://rakhaliaasset.com/">VISIT RAKHALIA ↗</a>
     </td>
   </tr>
 </table>
 
-## Technology & Platforms
-
-The tools and platforms I work with across product planning, implementation and operations.
+## Technology & platforms
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,laravel,php,nodejs,flutter,dart,firebase,mysql,postgres,redis,linux,git,github,figma&perline=9" alt="Technology toolkit"/>
 </div>
 
-| Area | Technologies & Platforms |
+| Area | Technologies & platforms |
 |:--|:--|
 | **Frontend** | Next.js · React · TypeScript · JavaScript · Tailwind CSS |
 | **Backend & APIs** | Laravel · PHP · Node.js · REST APIs |
 | **Mobile** | Flutter · Dart · Android · iOS |
-| **Data & Realtime** | MySQL · PostgreSQL · Redis · Firebase |
-| **Hosting & Infrastructure** | Linux · cPanel · WHM · Domain & DNS operations |
-| **Product & Collaboration** | Git · GitHub · Figma · Product planning |
+| **Data & realtime** | MySQL · PostgreSQL · Redis · Firebase |
+| **Hosting & infrastructure** | Linux · cPanel · WHM · Domain & DNS operations |
+| **Product & collaboration** | Git · GitHub · Figma · Product planning |
 
-## How I Approach Work
+## How I approach work
 
 <div align="center">
 
@@ -208,11 +173,11 @@ The tools and platforms I work with across product planning, implementation and 
 - **Respect the details:** Prioritise clarity, usability, consistency, security and performance.
 - **Build for continuity:** Make solutions maintainable, measurable and ready to evolve.
 
-## GitHub
+## GitHub activity
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=MasumBillahMusa&hide_border=true&background=00000000&ring=E21B2D&fire=FFFFFF&currStreakLabel=D9152B&sideLabels=777D85&dates=777D85" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=MasumBillahMusa&hide_border=true&background=00000000&ring=D6B36A&fire=B99245&currStreakLabel=D6B36A&sideLabels=8A9099&dates=8A9099" alt="GitHub contribution streak"/>
 
 <sub>Learning continuously. Building thoughtfully. Improving with every iteration.</sub>
 
@@ -222,13 +187,13 @@ The tools and platforms I work with across product planning, implementation and 
 
 <div align="center">
 
-## LET'S BUILD SOMETHING MEANINGFUL.
+## LET’S BUILD SOMETHING MEANINGFUL.
 
 **For thoughtful collaborations, practical digital solutions and ambitious ideas.**
 
-<a href="mailto:hello@mdmasumbillah.net"><img src="https://img.shields.io/badge/EMAIL_ME-111315?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/MasumBillahMusa"><img src="https://img.shields.io/badge/LINKEDIN-D9152B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://appcodera.com"><img src="https://img.shields.io/badge/APPCODERA-555B63?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AppCodera"/></a>
+<a href="mailto:hello@mdmasumbillah.net">EMAIL ME</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/MasumBillahMusa">LINKEDIN</a> &nbsp;·&nbsp;
+<a href="https://appcodera.com">APPCODERA</a>
 
 [Personal Website](https://mdmasumbillah.net) &nbsp;·&nbsp; [Facebook](https://www.facebook.com/mdmasumbillah.bgd) &nbsp;·&nbsp; [GitHub](https://github.com/MasumBillahMusa)
 
