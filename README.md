@@ -12,7 +12,11 @@
 
 *Bridging business, technology and creativity to build meaningful products and better digital experiences.*
 
-<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=18&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=920&height=48&lines=Turning+ideas+into+beautiful+digital+experiences.;Building+web%2C+mobile%2C+SaaS+and+service+platforms.;Connecting+business+operations+with+technology." alt="Animated introduction"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/animated-tagline-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/animated-tagline-light.svg"/>
+  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/animated-tagline-light.svg" width="100%" alt="Animated professional introduction"/>
+</picture>
 
 <br/>
 
