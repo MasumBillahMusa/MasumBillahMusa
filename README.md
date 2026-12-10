@@ -10,7 +10,7 @@
 
 *Bridging business, technology and creativity to build meaningful products and better digital experiences.*
 
-<p align="center"><strong>BUILDING DIGITAL PRODUCTS · CONNECTING TECHNOLOGY & BUSINESS · CREATING IMPACT</strong></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/animated-intro.svg?v=20261210" width="100%" alt="Animated professional introduction"/></p>
 
 <br/>
 
