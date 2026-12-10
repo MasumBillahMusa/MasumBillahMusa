@@ -1,20 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="560" viewBox="0 0 1600 560">
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020914"/><stop offset=".55" stop-color="#071a2a"/><stop offset="1" stop-color="#101827"/></linearGradient>
- <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0ad"/><stop offset=".28" stop-color="#d9a83d"/><stop offset=".58" stop-color="#fff0b0"/><stop offset="1" stop-color="#9b681b"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#d6a64b" stop-opacity=".28"/><stop offset="1" stop-color="#d6a64b" stop-opacity="0"/></radialGradient>
- <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#9eb3c5" opacity=".18"/></pattern>
- <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+ <radialGradient id="space"><stop offset="0" stop-color="#10294a"/><stop offset=".55" stop-color="#061426"/><stop offset="1" stop-color="#020812"/></radialGradient>
+ <radialGradient id="sun"><stop stop-color="#fff8cf"/><stop offset=".22" stop-color="#ffd66d"/><stop offset=".62" stop-color="#f5a623"/><stop offset="1" stop-color="#b85d13" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff2bd"/><stop offset=".35" stop-color="#e8b64e"/><stop offset=".7" stop-color="#b9781f"/><stop offset="1" stop-color="#fff0b2"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8bdcff"/><stop offset="1" stop-color="#1254a0"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+ <path id="orbit1" d="M150 280 C150 105 1450 105 1450 280 C1450 455 150 455 150 280"/>
+ <path id="orbit2" d="M270 280 C270 145 1330 145 1330 280 C1330 415 270 415 270 280"/>
+ <path id="orbit3" d="M390 280 C390 185 1210 185 1210 280 C1210 375 390 375 390 280"/>
 </defs>
-<rect width="1600" height="520" fill="url(#bg)"/><rect width="1600" height="520" fill="url(#dots)"/>
-<ellipse cx="800" cy="420" rx="650" ry="190" fill="url(#glow)"/>
-<path d="M-40 410 C260 110 430 120 680 300 S1110 520 1640 110" fill="none" stroke="#b7832d" stroke-width="18" opacity=".16" filter="url(#shadow)"/>
-<path d="M-40 410 C260 110 430 120 680 300 S1110 520 1640 110" fill="none" stroke="url(#gold)" stroke-width="3" opacity=".9"/>
-<path d="M-30 465 C280 230 470 205 700 350 S1180 500 1630 245" fill="none" stroke="url(#gold)" stroke-width="1.5" opacity=".55"/>
-<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
- <text x="800" y="260" font-size="168" font-weight="800" letter-spacing="9" fill="url(#gold)" stroke="#6d4a16" stroke-width="1">MMB</text>
- <text x="800" y="322" font-size="31" font-weight="700" letter-spacing="7" fill="#f2d48b">MD. MASUM BILLAH</text>
- <text x="800" y="370" font-size="16" letter-spacing="6" fill="#aebdcb">TECHNOLOGY  •  BUSINESS  •  INNOVATION</text>
+<rect width="1600" height="560" fill="url(#space)"/>
+<g opacity=".75" fill="#d8eaff">
+ <circle cx="90" cy="85" r="2"/><circle cx="220" cy="400" r="1.5"/><circle cx="370" cy="70" r="1.7"/><circle cx="520" cy="460" r="1.4"/><circle cx="690" cy="90" r="1.5"/><circle cx="920" cy="45" r="2"/><circle cx="1110" cy="480" r="1.6"/><circle cx="1280" cy="90" r="1.8"/><circle cx="1480" cy="410" r="2"/><circle cx="1540" cy="160" r="1.4"/><circle cx="760" cy="500" r="1.2"/><circle cx="1030" cy="140" r="1.2"/>
 </g>
-<g fill="#e5bf6b"><circle cx="240" cy="145" r="2"/><circle cx="1310" cy="115" r="2"/><circle cx="1180" cy="400" r="2"/><circle cx="410" cy="390" r="2"/></g>
+<path d="M0 380 Q390 20 760 230 T1600 130" fill="none" stroke="#174b83" stroke-width="75" opacity=".12" filter="url(#glow)"/>
+<g fill="none" stroke-linecap="round">
+ <use xlink:href="#orbit1" stroke="#1d5a91" stroke-width="2" opacity=".7"/>
+ <use xlink:href="#orbit2" stroke="#c18a35" stroke-width="2" opacity=".75"/>
+ <use xlink:href="#orbit3" stroke="#1e5d98" stroke-width="1.7" opacity=".65"/>
+ <path d="M150 280 C150 105 1450 105 1450 280" stroke="url(#gold)" stroke-width="2" opacity=".65"/>
+</g>
+<g>
+ <circle cx="800" cy="280" r="104" fill="#d99c31" opacity=".14" filter="url(#glow)"/>
+ <circle cx="800" cy="280" r="72" fill="url(#sun)" opacity=".82">
+  <animate attributeName="r" values="68;76;68" dur="4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".72;1;.72" dur="4s" repeatCount="indefinite"/>
+ </circle>
+ <circle cx="800" cy="280" r="95" fill="none" stroke="#d8a548" stroke-width="1.5" opacity=".55">
+  <animate attributeName="r" values="88;106;88" dur="4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".25;.7;.25" dur="4s" repeatCount="indefinite"/>
+ </circle>
+</g>
+<g fill="none" stroke="#d9a747" stroke-width="2" opacity=".9">
+ <path d="M210 280 C210 125 1390 125 1390 280 C1390 435 210 435 210 280"/>
+ <path d="M320 280 C320 165 1280 165 1280 280 C1280 395 320 395 320 280" stroke="#4e9bd4" opacity=".65"/>
+</g>
+<!-- Moving planets -->
+<g>
+ <circle r="18" fill="#d98b48"><animateMotion dur="18s" repeatCount="indefinite"><mpath xlink:href="#orbit1"/></animateMotion></circle>
+ <circle r="23" fill="url(#blue)"><animateMotion dur="24s" begin="-6s" repeatCount="indefinite"><mpath xlink:href="#orbit2"/></animateMotion></circle>
+ <circle r="29" fill="#c18a55"><animateMotion dur="30s" begin="-12s" repeatCount="indefinite"><mpath xlink:href="#orbit3"/></animateMotion></circle>
+ <g><circle r="22" fill="#c89b65"/><ellipse rx="39" ry="9" fill="none" stroke="#f0d09a" stroke-width="5" opacity=".9"/><ellipse rx="39" ry="9" fill="none" stroke="#76502a" stroke-width="2"/><animateMotion dur="36s" begin="-19s" repeatCount="indefinite"><mpath xlink:href="#orbit1"/></animateMotion></g>
+ <circle r="10" fill="#8fd6f3"><animateMotion dur="13s" begin="-4s" repeatCount="indefinite"><mpath xlink:href="#orbit2"/></animateMotion></circle>
+</g>
+<!-- Central emblem remains fixed -->
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+ <text x="800" y="296" font-size="142" font-weight="800" letter-spacing="2" fill="#e4ad45" opacity=".25" filter="url(#glow)">MMB</text>
+ <text x="800" y="296" font-size="142" font-weight="800" letter-spacing="2" fill="url(#gold)" stroke="#704914" stroke-width="1">MMB</text>
+ <path d="M610 315 Q800 360 990 315" fill="none" stroke="url(#gold)" stroke-width="4"/>
+ <text x="800" y="366" font-size="34" font-weight="700" letter-spacing="7" fill="#fff0c3">MD. MASUM BILLAH</text>
+ <text x="800" y="410" font-size="17" letter-spacing="5" fill="#b7cce1">TECHNOLOGY  •  BUSINESS  •  DIGITAL PRODUCTS</text>
+</g>
+<g fill="#ffe2a0"><circle cx="800" cy="315" r="4"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle></g>
 </svg>
