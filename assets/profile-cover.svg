@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020914"/><stop offset=".55" stop-color="#071a2a"/><stop offset="1" stop-color="#101827"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0ad"/><stop offset=".28" stop-color="#d9a83d"/><stop offset=".58" stop-color="#fff0b0"/><stop offset="1" stop-color="#9b681b"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#d6a64b" stop-opacity=".28"/><stop offset="1" stop-color="#d6a64b" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#9eb3c5" opacity=".18"/></pattern>
+ <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1600" height="520" fill="url(#bg)"/><rect width="1600" height="520" fill="url(#dots)"/>
+<ellipse cx="800" cy="420" rx="650" ry="190" fill="url(#glow)"/>
+<path d="M-40 410 C260 110 430 120 680 300 S1110 520 1640 110" fill="none" stroke="#b7832d" stroke-width="18" opacity=".16" filter="url(#shadow)"/>
+<path d="M-40 410 C260 110 430 120 680 300 S1110 520 1640 110" fill="none" stroke="url(#gold)" stroke-width="3" opacity=".9"/>
+<path d="M-30 465 C280 230 470 205 700 350 S1180 500 1630 245" fill="none" stroke="url(#gold)" stroke-width="1.5" opacity=".55"/>
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+ <text x="800" y="260" font-size="168" font-weight="800" letter-spacing="9" fill="url(#gold)" stroke="#6d4a16" stroke-width="1">MMB</text>
+ <text x="800" y="322" font-size="31" font-weight="700" letter-spacing="7" fill="#f2d48b">MD. MASUM BILLAH</text>
+ <text x="800" y="370" font-size="16" letter-spacing="6" fill="#aebdcb">TECHNOLOGY  •  BUSINESS  •  INNOVATION</text>
+</g>
+<g fill="#e5bf6b"><circle cx="240" cy="145" r="2"/><circle cx="1310" cy="115" r="2"/><circle cx="1180" cy="400" r="2"/><circle cx="410" cy="390" r="2"/></g>
+</svg>
