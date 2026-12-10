@@ -61,7 +61,7 @@
 
 ## Professional profile
 
-I’m **MD. Masum Billah (Nature)** — a technology and operations professional, digital product builder, full-stack and mobile application developer, and digital creative based in Dhaka, Bangladesh.
+I’m **Masum Billah (Nature)** — a technology and operations professional, digital product builder, full-stack and mobile application developer, and digital creative based in Dhaka, Bangladesh.
 
 My experience brings together **IT, software and web development, hosting infrastructure, business operations, product planning, team coordination and digital communication**. I work across the full journey: understanding a business need, planning a solution, coordinating its delivery, supporting the systems behind it and improving the experience for customers and teams.
 
@@ -210,6 +210,6 @@ A focused overview of the capabilities I bring to technology, business operation
 
 [Personal Website](https://mdmasumbillah.net) &nbsp;·&nbsp; [Facebook](https://www.facebook.com/mdmasumbillah.bgd) &nbsp;·&nbsp; [GitHub](https://github.com/MasumBillahMusa)
 
-<sub>© MD. MASUM BILLAH (NATURE) · TECHNOLOGY · OPERATIONS · DIGITAL PRODUCTS</sub>
+<sub>© MASUM BILLAH (NATURE) · TECHNOLOGY · OPERATIONS · DIGITAL PRODUCTS</sub>
 
 </div>
