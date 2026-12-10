@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-banner-dark.svg?v=20261210-cinematic1" width="100%" alt="Animated MMB cinematic portfolio cover"/>
+  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-cover.gif?v=20261210" width="100%" alt="MMB animated cinematic portfolio cover"/>
 </p>
 
 <br/>
