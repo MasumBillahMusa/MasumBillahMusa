@@ -1,54 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="t d">
-<title id="t">MMB — A cinematic solar system</title><desc id="d">A premium deep-space scene with a radiant sun, realistic stylized planets moving on orbital paths, and a gold MMB identity.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+<title id="title">MMB — Infinite Solar Orbit</title><desc id="desc">A premium animated solar system with a glowing sun, orbiting planets, Saturn rings, starfield and gold MMB identity.</desc>
 <defs>
- <linearGradient id="space" x2="0.9" y2="1"><stop stop-color="#010611"/><stop offset=".48" stop-color="#07172c"/><stop offset="1" stop-color="#020711"/></linearGradient>
- <radialGradient id="sun"><stop stop-color="#fffde7"/><stop offset=".16" stop-color="#fff0a8"/><stop offset=".42" stop-color="#ffb52e"/><stop offset=".72" stop-color="#f36c17"/><stop offset="1" stop-color="#e34b08" stop-opacity="0"/></radialGradient>
- <radialGradient id="earth" cx="32%" cy="28%"><stop stop-color="#d8f8ff"/><stop offset=".22" stop-color="#348ec7"/><stop offset=".63" stop-color="#12518c"/><stop offset="1" stop-color="#031329"/></radialGradient>
- <radialGradient id="jupiter" cx="30%" cy="25%"><stop stop-color="#fff1d1"/><stop offset=".45" stop-color="#c9945e"/><stop offset=".82" stop-color="#8b5635"/><stop offset="1" stop-color="#291a17"/></radialGradient>
- <radialGradient id="mars" cx="30%" cy="25%"><stop stop-color="#ffd1a0"/><stop offset=".5" stop-color="#c45e36"/><stop offset="1" stop-color="#431c19"/></radialGradient>
- <radialGradient id="ice" cx="30%" cy="25%"><stop stop-color="#f4fdff"/><stop offset=".5" stop-color="#8db9d0"/><stop offset="1" stop-color="#243d5b"/></radialGradient>
- <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4cf"/><stop offset=".28" stop-color="#e8bd65"/><stop offset=".6" stop-color="#a96e26"/><stop offset=".82" stop-color="#f6d98f"/><stop offset="1" stop-color="#8b571e"/></linearGradient>
- <radialGradient id="nebula"><stop stop-color="#235b8b" stop-opacity=".4"/><stop offset="1" stop-color="#09213c" stop-opacity="0"/></radialGradient>
- <filter id="bloom"><feGaussianBlur stdDeviation="22"/></filter><filter id="soft"><feGaussianBlur stdDeviation="5"/></filter><filter id="shine"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <clipPath id="earthClip"><circle r="26"/></clipPath><clipPath id="jupiterClip"><circle r="31"/></clipPath>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#01050d"/><stop offset=".48" stop-color="#07182c"/><stop offset="1" stop-color="#020711"/></linearGradient>
+ <radialGradient id="nebula"><stop stop-color="#1c5484" stop-opacity=".45"/><stop offset=".5" stop-color="#12345c" stop-opacity=".2"/><stop offset="1" stop-color="#061326" stop-opacity="0"/></radialGradient>
+ <radialGradient id="sun"><stop stop-color="#fffde8"/><stop offset=".12" stop-color="#fff4bd"/><stop offset=".32" stop-color="#ffd05c"/><stop offset=".62" stop-color="#ff922b"/><stop offset="1" stop-color="#e94d12" stop-opacity="0"/></radialGradient>
+ <radialGradient id="earth" cx="32%" cy="25%"><stop stop-color="#e4fbff"/><stop offset=".22" stop-color="#61c7ed"/><stop offset=".48" stop-color="#1979bd"/><stop offset=".78" stop-color="#0b376c"/><stop offset="1" stop-color="#020c20"/></radialGradient>
+ <radialGradient id="jupiter" cx="30%" cy="22%"><stop stop-color="#fff2d7"/><stop offset=".38" stop-color="#d8a879"/><stop offset=".75" stop-color="#9a6547"/><stop offset="1" stop-color="#30202a"/></radialGradient>
+ <radialGradient id="saturn" cx="30%" cy="22%"><stop stop-color="#fff2c8"/><stop offset=".45" stop-color="#d6b27c"/><stop offset="1" stop-color="#6e4b32"/></radialGradient>
+ <radialGradient id="mars" cx="28%" cy="22%"><stop stop-color="#ffd0a2"/><stop offset=".5" stop-color="#ce6842"/><stop offset="1" stop-color="#4b1e1b"/></radialGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5d5"/><stop offset=".24" stop-color="#e8bf70"/><stop offset=".52" stop-color="#a86d25"/><stop offset=".78" stop-color="#ffe4a1"/><stop offset="1" stop-color="#87531b"/></linearGradient>
+ <filter id="bloom"><feGaussianBlur stdDeviation="20"/></filter><filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <clipPath id="earthClip"><circle r="24"/></clipPath><clipPath id="jupiterClip"><circle r="28"/></clipPath>
+ <path id="orbitA" d="M130 280 C130 55 1470 55 1470 280 C1470 505 130 505 130 280"/>
+ <path id="orbitB" d="M235 280 C235 100 1365 100 1365 280 C1365 460 235 460 235 280"/>
+ <path id="orbitC" d="M350 280 C350 145 1250 145 1250 280 C1250 415 350 415 350 280"/>
+ <path id="orbitD" d="M465 280 C465 185 1135 185 1135 280 C1135 375 465 375 465 280"/>
 </defs>
-<rect width="1600" height="560" fill="url(#space)"/>
-<!-- Distant nebulae and star field -->
-<ellipse cx="300" cy="140" rx="430" ry="230" fill="url(#nebula)" filter="url(#bloom)"/><ellipse cx="1320" cy="390" rx="460" ry="250" fill="url(#nebula)" filter="url(#bloom)"/>
-<path d="M-80 410 C210 170 390 110 620 190 S1110 420 1680 70" fill="none" stroke="#347bb0" stroke-width="90" opacity=".08" filter="url(#bloom)"/>
+<rect width="1600" height="560" fill="url(#bg)"/>
+<!-- Layered cosmic clouds -->
+<ellipse cx="280" cy="140" rx="430" ry="230" fill="url(#nebula)" filter="url(#bloom)"/><ellipse cx="1330" cy="405" rx="430" ry="230" fill="url(#nebula)" filter="url(#bloom)"/>
+<path d="M-80 450 C220 190 430 90 640 190 S1120 470 1680 70" fill="none" stroke="#2c78b3" stroke-width="80" opacity=".07" filter="url(#bloom)"/>
+<!-- Starfield -->
 <g fill="#d9edff">
-<circle cx="78" cy="92" r="1.4"/><circle cx="142" cy="350" r="1"/><circle cx="225" cy="60" r="1.2"/><circle cx="332" cy="430" r="1.5"/><circle cx="445" cy="118" r="1"/><circle cx="590" cy="488" r="1.1"/><circle cx="690" cy="54" r="1.4"/><circle cx="916" cy="65" r="1"/><circle cx="1040" cy="470" r="1.3"/><circle cx="1190" cy="92" r="1.1"/><circle cx="1325" cy="165" r="1.5"/><circle cx="1450" cy="425" r="1.1"/><circle cx="1530" cy="115" r="1.3"/><circle cx="780" cy="500" r="1"/><circle cx="110" cy="220" r="1"/><circle cx="1490" cy="280" r="1"/>
+<circle cx="70" cy="80" r="1.5"/><circle cx="160" cy="390" r="1.2"/><circle cx="250" cy="54" r="1.2"/><circle cx="355" cy="455" r="1.4"/><circle cx="470" cy="105" r="1.1"/><circle cx="590" cy="485" r="1.2"/><circle cx="690" cy="65" r="1.5"/><circle cx="920" cy="42" r="1.1"/><circle cx="1035" cy="480" r="1.3"/><circle cx="1160" cy="85" r="1.2"/><circle cx="1290" cy="150" r="1.4"/><circle cx="1440" cy="440" r="1.3"/><circle cx="1535" cy="105" r="1.4"/><circle cx="760" cy="510" r="1.1"/>
 </g>
-<g fill="#9bd5ff"><circle cx="180" cy="170" r="2"><animate attributeName="opacity" values=".15;.9;.15" dur="4s" repeatCount="indefinite"/></circle><circle cx="1370" cy="210" r="1.8"><animate attributeName="opacity" values=".9;.2;.9" dur="5s" repeatCount="indefinite"/></circle><circle cx="1080" cy="100" r="1.7"><animate attributeName="opacity" values=".2;.8;.2" dur="3.5s" repeatCount="indefinite"/></circle></g>
-<!-- Solar corona and sun -->
-<circle cx="800" cy="280" r="112" fill="#ff9d26" opacity=".12" filter="url(#bloom)"/>
-<circle cx="800" cy="280" r="82" fill="url(#sun)" filter="url(#shine)"><animate attributeName="opacity" values=".88;1;.88" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="800" cy="280" r="48" fill="none" stroke="#fff0b0" stroke-width="1.4" opacity=".35"><animate attributeName="r" values="45;54;45" dur="5s" repeatCount="indefinite"/></circle>
-<!-- Elliptical orbital planes -->
-<g fill="none" stroke-linecap="round">
- <ellipse cx="800" cy="280" rx="650" ry="205" stroke="#bd8e48" stroke-width="1.4" opacity=".55"/>
- <ellipse cx="800" cy="280" rx="535" ry="166" stroke="#5289b5" stroke-width="1.2" opacity=".55"/>
- <ellipse cx="800" cy="280" rx="405" ry="126" stroke="#bd8e48" stroke-width="1.2" opacity=".42"/>
- <ellipse cx="800" cy="280" rx="285" ry="88" stroke="#5289b5" stroke-width="1" opacity=".38"/>
-</g>
-<!-- Planets orbit clockwise around the sun. Each planet is shaded and textured. -->
+<g fill="#a8d8ff"><circle cx="190" cy="170" r="2"><animate attributeName="opacity" values=".15;.9;.15" dur="3.8s" repeatCount="indefinite"/></circle><circle cx="1390" cy="190" r="1.8"><animate attributeName="opacity" values=".8;.2;.8" dur="4.6s" repeatCount="indefinite"/></circle><circle cx="1080" cy="465" r="1.7"><animate attributeName="opacity" values=".2;.85;.2" dur="3.2s" repeatCount="indefinite"/></circle></g>
+<!-- Orbit lines -->
+<g fill="none" stroke-linecap="round"><use xlink:href="#orbitA" stroke="#b98b48" stroke-width="1.5" opacity=".52"/><use xlink:href="#orbitB" stroke="#4d8dbd" stroke-width="1.3" opacity=".5"/><use xlink:href="#orbitC" stroke="#d1a45a" stroke-width="1.2" opacity=".42"/><use xlink:href="#orbitD" stroke="#4b83b2" stroke-width="1.1" opacity=".38"/></g>
+<!-- Solar corona: pulse is subtle and loop-safe -->
+<circle cx="800" cy="280" r="112" fill="#ff9a2b" opacity=".16" filter="url(#bloom)"/>
+<circle cx="800" cy="280" r="78" fill="url(#sun)" filter="url(#glow)"><animate attributeName="opacity" values=".9;1;.9" dur="4.6s" repeatCount="indefinite"/></circle>
+<circle cx="800" cy="280" r="92" fill="none" stroke="#ffc96b" stroke-width="1.2" opacity=".4"><animate attributeName="r" values="84;100;84" dur="5.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".18;.52;.18" dur="5.5s" repeatCount="indefinite"/></circle>
+<!-- Animated solar flare glides around the outer orbit -->
+<circle r="5" fill="#fff0b5" filter="url(#glow)"><animateMotion dur="22s" repeatCount="indefinite"><mpath xlink:href="#orbitA"/></animateMotion></circle>
+<circle r="2.5" fill="#ffd27b"><animateMotion dur="22s" begin="-0.35s" repeatCount="indefinite"><mpath xlink:href="#orbitA"/></animateMotion></circle>
+<!-- Orbiting planets with shaded surfaces and surface detail -->
 <g>
- <g><circle r="12" fill="url(#mars)"/><path d="M-7 -2 Q0 -7 7 -2" stroke="#f7b27e" opacity=".5" fill="none"/><animateTransform attributeName="transform" type="rotate" from="0 800 280" to="360 800 280" dur="18s" repeatCount="indefinite"/></g>
- <g transform="translate(1085 280)"><circle r="18" fill="url(#ice)"/><ellipse cx="-5" cy="-6" rx="7" ry="3" fill="#fff" opacity=".2"/></g>
- <g><g transform="translate(1185 280)"><circle r="24" fill="url(#mars)"/><path d="M-15 -3 Q-4 -12 9 -5 M-8 9 Q4 3 15 8" stroke="#f7bd91" stroke-width="2" opacity=".28" fill="none"/></g><animateTransform attributeName="transform" type="rotate" from="0 800 280" to="360 800 280" dur="34s" repeatCount="indefinite"/></g>
- <g><g transform="translate(1335 280)"><circle r="31" fill="url(#jupiter)"/><g clip-path="url(#jupiterClip)" opacity=".65"><path d="M-34 -18 Q0 -28 34 -15 M-34 -5 Q0 4 34 -4 M-34 10 Q0 20 34 9 M-34 22 Q0 30 34 20" fill="none" stroke="#f5d6ad" stroke-width="5"/><ellipse cx="8" cy="7" rx="8" ry="4" fill="#a64c31"/></g></g><animateTransform attributeName="transform" type="rotate" from="0 800 280" to="360 800 280" dur="52s" repeatCount="indefinite"/></g>
- <g><g transform="translate(1450 280)"><circle r="23" fill="url(#ice)"/><path d="M-18 -4 Q0 -13 18 -5" fill="none" stroke="#fff" opacity=".35"/></g><animateTransform attributeName="transform" type="rotate" from="0 800 280" to="360 800 280" dur="72s" repeatCount="indefinite"/></g>
- <g><g transform="translate(1260 280)"><ellipse rx="49" ry="11" fill="none" stroke="#d9c18e" stroke-width="7" opacity=".75"/><ellipse rx="49" ry="11" fill="none" stroke="#fff0c2" stroke-width="1.5"/><circle r="25" fill="url(#jupiter)"/><path d="M-21 -4 Q0 -12 21 -4 M-18 8 Q0 14 18 8" stroke="#f5d6ad" stroke-width="3" opacity=".5" fill="none"/></g><animateTransform attributeName="transform" type="rotate" from="0 800 280" to="360 800 280" dur="90s" repeatCount="indefinite"/></g>
+ <g><circle r="10" fill="url(#mars)"/><path d="M-6 -2 Q0 -7 7 -3" fill="none" stroke="#ffd3a5" stroke-width="1.5" opacity=".55"/><animateMotion dur="16s" repeatCount="indefinite"><mpath xlink:href="#orbitD"/></animateMotion></g>
+ <g><circle r="15" fill="url(#earth)"/><g clip-path="url(#earthClip)" fill="#6dbb79" opacity=".82"><path d="M-19 -9 l8 -7 8 3 3 8 -7 4 -3 8 -8 -3 -5 -7z M4 2 l7 -5 9 4 -4 10 -8 5 -6 -7z"/></g><circle r="15" fill="none" stroke="#9ce3ff" stroke-opacity=".5"/><animateMotion dur="23s" begin="-5s" repeatCount="indefinite"><mpath xlink:href="#orbitC"/></animateMotion></g>
+ <g><circle r="28" fill="url(#jupiter)"/><g clip-path="url(#jupiterClip)" fill="none" stroke-linecap="round"><path d="M-32 -15 Q0 -23 32 -13 M-32 -5 Q0 1 32 -4 M-32 8 Q0 15 32 7 M-32 19 Q0 25 32 17" stroke="#f4d5ad" stroke-width="5" opacity=".65"/><path d="M-32 0 Q0 5 32 0" stroke="#744b3e" stroke-width="4" opacity=".6"/></g><ellipse cx="7" cy="7" rx="6" ry="3.5" fill="#a94e36" opacity=".75"/><animateMotion dur="34s" begin="-12s" repeatCount="indefinite"><mpath xlink:href="#orbitB"/></animateMotion></g>
+ <g><ellipse rx="44" ry="12" fill="none" stroke="#d8c08d" stroke-width="7" opacity=".78"/><ellipse rx="44" ry="12" fill="none" stroke="#fff0c6" stroke-width="1.6" opacity=".85"/><circle r="19" fill="url(#saturn)"/><path d="M-13 -4 Q0 -11 14 -4 M-14 7 Q0 13 14 7" fill="none" stroke="#fff0cb" opacity=".35" stroke-width="2"/><animateMotion dur="48s" begin="-19s" repeatCount="indefinite"><mpath xlink:href="#orbitA"/></animateMotion></g>
+ <g><circle r="7" fill="url(#earth)"/><animateMotion dur="12s" begin="-3s" repeatCount="indefinite"><mpath xlink:href="#orbitD"/></animateMotion></g>
 </g>
-<!-- Foreground MMB identity, crisp and visually dominant -->
+<!-- MMB identity sits above the sun, with a restrained glass panel for legibility -->
+<rect x="555" y="190" width="490" height="184" rx="18" fill="#020916" opacity=".48" stroke="#d7ad62" stroke-opacity=".25"/>
 <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
- <rect x="550" y="188" width="500" height="185" rx="22" fill="#020a16" opacity=".42"/>
- <text x="800" y="286" font-size="142" font-weight="800" letter-spacing="3" fill="#e7b85b" opacity=".2" filter="url(#soft)">MMB</text>
- <text x="800" y="286" font-size="142" font-weight="800" letter-spacing="3" fill="url(#gold)" stroke="#6f4b1e" stroke-width="1">MMB</text>
- <path d="M635 307 Q800 345 965 307" fill="none" stroke="url(#gold)" stroke-width="3"/>
- <text x="800" y="383" font-size="31" font-weight="700" letter-spacing="8" fill="#fff1d0">MASUM BILLAH</text>
- <text x="800" y="420" font-size="15" letter-spacing="5" fill="#b9cde0">TECHNOLOGY  ·  BUSINESS  ·  DIGITAL PRODUCTS</text>
+ <text x="800" y="287" font-size="142" font-weight="800" letter-spacing="3" fill="#f3cf82" opacity=".2" filter="url(#glow)">MMB</text>
+ <text x="800" y="287" font-size="142" font-weight="800" letter-spacing="3" fill="url(#gold)" stroke="#76501e" stroke-width="1">MMB</text>
+ <path d="M642 309 Q800 344 958 309" fill="none" stroke="url(#gold)" stroke-width="3"/>
+ <text x="800" y="382" font-size="30" font-weight="700" letter-spacing="7" fill="#fff1d0">MASUM BILLAH</text>
+ <text x="800" y="418" font-size="15" letter-spacing="4.5" fill="#c0d0df">TECHNOLOGY  ·  BUSINESS  ·  DIGITAL PRODUCTS</text>
 </g>
-<g font-family="Arial, Helvetica, sans-serif" fill="#b7c9dc" font-size="12" letter-spacing="3" opacity=".72"><text x="72" y="72">PERSONAL PORTFOLIO</text><text x="1528" y="72" text-anchor="end">DHAKA · BANGLADESH</text></g>
-<path d="M72 91 H250 M1350 91 H1528" stroke="#c69b4e" stroke-width="1" opacity=".55"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#b8cadc" font-size="12" letter-spacing="3" opacity=".72"><text x="72" y="72">PERSONAL PORTFOLIO</text><text x="1528" y="72" text-anchor="end">DHAKA · BANGLADESH</text></g><path d="M72 92 H245 M1355 92 H1528" stroke="#c69b4e" stroke-width="1" opacity=".55"/>
 </svg>
