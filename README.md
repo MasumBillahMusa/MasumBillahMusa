@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-cover.gif?v=20261210" width="100%" alt="MMB animated cinematic portfolio cover"/>
+  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/profile-cover.svg?v=20261210-premium" width="100%" alt="MMB animated cinematic portfolio cover"/>
 </p>
 
 <br/>
@@ -10,11 +10,7 @@
 
 *Bridging business, technology and creativity to build meaningful products and better digital experiences.*
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/animated-tagline-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/animated-tagline-light.svg"/>
-  <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/animated-tagline-light.svg" width="100%" alt="Animated professional introduction"/>
-</picture>
+<p align="center"><strong>BUILDING DIGITAL PRODUCTS · CONNECTING TECHNOLOGY & BUSINESS · CREATING IMPACT</strong></p>
 
 <br/>
 
@@ -22,25 +18,25 @@
   <tr>
     <td align="center" width="25%">
       <a href="https://mdmasumbillah.net">
-        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-personal.svg" width="48" alt="Personal website"/><br/>
+        🌐<br/>
         <strong>PERSONAL WEBSITE</strong><br/><sub>PORTFOLIO & PROFILE</sub>
       </a>
     </td>
     <td align="center" width="25%">
       <a href="https://appcodera.com">
-        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-appcodera.svg" width="48" alt="AppCodera"/><br/>
+        💻<br/>
         <strong>APPCODERA</strong><br/><sub>DIGITAL PRODUCTS</sub>
       </a>
     </td>
     <td align="center" width="25%">
       <a href="https://sindabadhost.com">
-        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-hosting.svg" width="48" alt="Sindabad Host"/><br/>
+        ☁️<br/>
         <strong>SINDABAD HOST</strong><br/><sub>DOMAINS & HOSTING</sub>
       </a>
     </td>
     <td align="center" width="25%">
       <a href="https://www.linkedin.com/in/MasumBillahMusa">
-        <img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icon-connect.svg" width="48" alt="LinkedIn"/><br/>
+        🔗<br/>
         <strong>LET'S CONNECT</strong><br/><sub>LINKEDIN</sub>
       </a>
     </td>
@@ -50,7 +46,7 @@
 <br/>
 
 [![GitHub followers](https://img.shields.io/github/followers/MasumBillahMusa?label=FOLLOWERS&style=flat-square&color=8B5CF6&labelColor=24213B)](https://github.com/MasumBillahMusa?tab=followers)
-![Profile views](https://komarev.com/ghpvc/?username=MasumBillahMusa&style=flat-square&color=C13D91&label=PROFILE+VIEWS)
+
 
 <sub>DHAKA, BANGLADESH&nbsp; · &nbsp;OPEN TO MEANINGFUL COLLABORATION</sub>
 
@@ -103,14 +99,14 @@ I’m comfortable working between technical teams, business stakeholders, servic
 A focused overview of the capabilities I bring to technology, business operations and digital product delivery.
 
 <table>
-<tr><td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-web-development.svg?v=20261209-premium3" width="40" align="left" alt=""/> **Web & Application Development**<br/>Business websites, custom web applications, admin dashboards, APIs and database-backed platforms.</td>
-<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-mobile-products.svg?v=20261209-premium3" width="40" align="left" alt=""/> **Mobile App & Product Solutions**<br/>Flutter-based Android and iOS experiences, product planning, MVP definition and integrations.</td></tr>
-<tr><td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-hosting-infrastructure.svg?v=20261209-premium3" width="40" align="left" alt=""/> **Domains, Hosting & Infrastructure**<br/>Domain management, cPanel/WHM, DNS, SSL, migrations and hosting integrations.</td>
-<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-it-support.svg?v=20261209-premium3" width="40" align="left" alt=""/> **IT Support & Systems**<br/>Business IT coordination, technical troubleshooting, system setup, website/email support and maintenance.</td></tr>
-<tr><td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-business-automation.svg?v=20261209-premium3" width="40" align="left" alt=""/> **Business Process & Automation**<br/>HR and payroll workflows, Excel automation, KPI tracking, dashboards, ERP coordination and reporting.</td>
-<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-business-development.svg?v=20261209-premium3" width="40" align="left" alt=""/> **Business Development & Project Coordination**<br/>Service positioning, project delivery, stakeholder coordination, client requirements and operational follow-through.</td></tr>
-<tr><td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-creative-marketing.svg?v=20261209-premium3" width="40" align="left" alt=""/> **Creative & Digital Marketing**<br/>Digital content, motion-graphic concepts, promotional materials, brand communication and UI/UX feedback.</td>
-<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/MasumBillahMusa/MasumBillahMusa/main/assets/icons/service-technology-consulting.svg?v=20261209-premium3" width="40" align="left" alt=""/> **Technology Planning & Consulting**<br/>IT solution planning, requirements, platform roadmaps, MVP scoping, implementation guidance and handover.</td></tr>
+<tr><td width="50%" valign="top">**Web & Application Development**<br/>Business websites, custom web applications, admin dashboards, APIs and database-backed platforms.</td>
+<td width="50%" valign="top">**Mobile App & Product Solutions**<br/>Flutter-based Android and iOS experiences, product planning, MVP definition and integrations.</td></tr>
+<tr><td width="50%" valign="top">**Domains, Hosting & Infrastructure**<br/>Domain management, cPanel/WHM, DNS, SSL, migrations and hosting integrations.</td>
+<td width="50%" valign="top">**IT Support & Systems**<br/>Business IT coordination, technical troubleshooting, system setup, website/email support and maintenance.</td></tr>
+<tr><td width="50%" valign="top">**Business Process & Automation**<br/>HR and payroll workflows, Excel automation, KPI tracking, dashboards, ERP coordination and reporting.</td>
+<td width="50%" valign="top">**Business Development & Project Coordination**<br/>Service positioning, project delivery, stakeholder coordination, client requirements and operational follow-through.</td></tr>
+<tr><td width="50%" valign="top">**Creative & Digital Marketing**<br/>Digital content, motion-graphic concepts, promotional materials, brand communication and UI/UX feedback.</td>
+<td width="50%" valign="top">**Technology Planning & Consulting**<br/>IT solution planning, requirements, platform roadmaps, MVP scoping, implementation guidance and handover.</td></tr>
 </table>
 
 ## Selected projects
